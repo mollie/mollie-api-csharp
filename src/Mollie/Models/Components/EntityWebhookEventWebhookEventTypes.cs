@@ -74,6 +74,12 @@ namespace Mollie.Models.Components
         public static readonly EntityWebhookEventWebhookEventTypes UnmatchedCreditTransferReturnFailed = new EntityWebhookEventWebhookEventTypes("unmatched-credit-transfer.return.failed");
         public static readonly EntityWebhookEventWebhookEventTypes ReportCompleted = new EntityWebhookEventWebhookEventTypes("report.completed");
         public static readonly EntityWebhookEventWebhookEventTypes ReportFailed = new EntityWebhookEventWebhookEventTypes("report.failed");
+        public static readonly EntityWebhookEventWebhookEventTypes DisputeCreated = new EntityWebhookEventWebhookEventTypes("dispute.created");
+        public static readonly EntityWebhookEventWebhookEventTypes DisputeUpdated = new EntityWebhookEventWebhookEventTypes("dispute.updated");
+        public static readonly EntityWebhookEventWebhookEventTypes DisputeResolved = new EntityWebhookEventWebhookEventTypes("dispute.resolved");
+        public static readonly EntityWebhookEventWebhookEventTypes FileAccepted = new EntityWebhookEventWebhookEventTypes("file.accepted");
+        public static readonly EntityWebhookEventWebhookEventTypes FileRejected = new EntityWebhookEventWebhookEventTypes("file.rejected");
+        public static readonly EntityWebhookEventWebhookEventTypes FileFailed = new EntityWebhookEventWebhookEventTypes("file.failed");
         public static readonly EntityWebhookEventWebhookEventTypes Wildcard = new EntityWebhookEventWebhookEventTypes("*");
 
         private static readonly Dictionary <string, EntityWebhookEventWebhookEventTypes> _knownValues =
@@ -129,6 +135,12 @@ namespace Mollie.Models.Components
                 ["unmatched-credit-transfer.return.failed"] = UnmatchedCreditTransferReturnFailed,
                 ["report.completed"] = ReportCompleted,
                 ["report.failed"] = ReportFailed,
+                ["dispute.created"] = DisputeCreated,
+                ["dispute.updated"] = DisputeUpdated,
+                ["dispute.resolved"] = DisputeResolved,
+                ["file.accepted"] = FileAccepted,
+                ["file.rejected"] = FileRejected,
+                ["file.failed"] = FileFailed,
                 ["*"] = Wildcard
             };
 

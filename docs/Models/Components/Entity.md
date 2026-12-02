@@ -62,3 +62,15 @@ Entity.CreateDraftTransferResponse(/* values here */);
 ```csharp
 Entity.CreateBusinessAccountResponse(/* values here */);
 ```
+
+### EntityDispute
+
+```csharp
+Entity.CreateEntityDispute(/* values here */);
+```
+
+### EntityFile
+
+```csharp
+Entity.CreateEntityFile(/* values here */);
+```

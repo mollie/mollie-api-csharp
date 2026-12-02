@@ -120,6 +120,18 @@ namespace Mollie.Models.Components
         ReportCompleted,
         [JsonProperty("report.failed")]
         ReportFailed,
+        [JsonProperty("dispute.created")]
+        DisputeCreated,
+        [JsonProperty("dispute.updated")]
+        DisputeUpdated,
+        [JsonProperty("dispute.resolved")]
+        DisputeResolved,
+        [JsonProperty("file.accepted")]
+        FileAccepted,
+        [JsonProperty("file.rejected")]
+        FileRejected,
+        [JsonProperty("file.failed")]
+        FileFailed,
         [JsonProperty("*")]
         Wildcard,
     }
