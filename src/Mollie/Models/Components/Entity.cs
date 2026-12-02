@@ -45,6 +45,10 @@ namespace Mollie.Models.Components
 
         public static EntityType BusinessAccountResponse { get { return new EntityType("business-account-response"); } }
 
+        public static EntityType EntityDispute { get { return new EntityType("entity-dispute"); } }
+
+        public static EntityType EntityFile { get { return new EntityType("entity-file"); } }
+
         public override string ToString() { return Value; }
         public static implicit operator String(EntityType v) { return v.Value; }
         public static EntityType FromString(string v) {
@@ -59,6 +63,8 @@ namespace Mollie.Models.Components
                 case "transfer-response": return TransferResponse;
                 case "draft-transfer-response": return DraftTransferResponse;
                 case "business-account-response": return BusinessAccountResponse;
+                case "entity-dispute": return EntityDispute;
+                case "entity-file": return EntityFile;
                 default: throw new ArgumentException("Invalid value for EntityType");
             }
         }
@@ -114,6 +120,12 @@ namespace Mollie.Models.Components
 
         [SpeakeasyMetadata("form:explode=true")]
         public BusinessAccountResponse? BusinessAccountResponse { get; set; }
+
+        [SpeakeasyMetadata("form:explode=true")]
+        public EntityDispute? EntityDispute { get; set; }
+
+        [SpeakeasyMetadata("form:explode=true")]
+        public EntityFile? EntityFile { get; set; }
 
         public EntityType Type { get; set; }
         public static Entity CreatePaymentResponse(PaymentResponse paymentResponse)
@@ -196,6 +208,22 @@ namespace Mollie.Models.Components
             res.BusinessAccountResponse = businessAccountResponse;
             return res;
         }
+        public static Entity CreateEntityDispute(EntityDispute entityDispute)
+        {
+            EntityType typ = EntityType.EntityDispute;
+
+            Entity res = new Entity(typ);
+            res.EntityDispute = entityDispute;
+            return res;
+        }
+        public static Entity CreateEntityFile(EntityFile entityFile)
+        {
+            EntityType typ = EntityType.EntityFile;
+
+            Entity res = new Entity(typ);
+            res.EntityFile = entityFile;
+            return res;
+        }
 
         public class EntityConverter : JsonConverter
         {
@@ -255,6 +283,26 @@ namespace Mollie.Models.Components
 
                 try
                 {
+                    return new Entity(EntityType.EntityDispute)
+                    {
+                        EntityDispute = ResponseBodyDeserializer.DeserializeUndiscriminatedUnionMember<EntityDispute>(json)
+                    };
+                }
+                catch (ResponseBodyDeserializer.MissingMemberException)
+                {
+                    fallbackCandidates.Add((typeof(EntityDispute), new Entity(EntityType.EntityDispute), "EntityDispute"));
+                }
+                catch (ResponseBodyDeserializer.DeserializationException)
+                {
+                    // try next option
+                }
+                catch (Exception)
+                {
+                    throw;
+                }
+
+                try
+                {
                     return new Entity(EntityType.CaptureResponse)
                     {
                         CaptureResponse = ResponseBodyDeserializer.DeserializeUndiscriminatedUnionMember<CaptureResponse>(json)
@@ -263,6 +311,26 @@ namespace Mollie.Models.Components
                 catch (ResponseBodyDeserializer.MissingMemberException)
                 {
                     fallbackCandidates.Add((typeof(CaptureResponse), new Entity(EntityType.CaptureResponse), "CaptureResponse"));
+                }
+                catch (ResponseBodyDeserializer.DeserializationException)
+                {
+                    // try next option
+                }
+                catch (Exception)
+                {
+                    throw;
+                }
+
+                try
+                {
+                    return new Entity(EntityType.EntityFile)
+                    {
+                        EntityFile = ResponseBodyDeserializer.DeserializeUndiscriminatedUnionMember<EntityFile>(json)
+                    };
+                }
+                catch (ResponseBodyDeserializer.MissingMemberException)
+                {
+                    fallbackCandidates.Add((typeof(EntityFile), new Entity(EntityType.EntityFile), "EntityFile"));
                 }
                 catch (ResponseBodyDeserializer.DeserializationException)
                 {
@@ -502,6 +570,18 @@ namespace Mollie.Models.Components
                 if (res.BusinessAccountResponse != null)
                 {
                     writer.WriteRawValue(Utilities.SerializeJSON(res.BusinessAccountResponse));
+                    return;
+                }
+
+                if (res.EntityDispute != null)
+                {
+                    writer.WriteRawValue(Utilities.SerializeJSON(res.EntityDispute));
+                    return;
+                }
+
+                if (res.EntityFile != null)
+                {
+                    writer.WriteRawValue(Utilities.SerializeJSON(res.EntityFile));
                     return;
                 }
 
