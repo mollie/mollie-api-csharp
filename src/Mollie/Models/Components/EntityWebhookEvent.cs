@@ -51,7 +51,7 @@ namespace Mollie.Models.Components
         /// Full payload of the event.
         /// </summary>
         [JsonProperty("_embedded")]
-        public Embedded? Embedded { get; set; } = null;
+        public EntityWebhookEventEmbedded? Embedded { get; set; } = null;
 
         /// <summary>
         /// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.

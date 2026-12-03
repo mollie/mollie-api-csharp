@@ -47,7 +47,7 @@ CreateRefundRequest req = new CreateRefundRequest() {
                     Value = "10.00",
                 },
                 Source = new RefundRequestSource() {
-                    Type = Mollie.Models.Components.Type.Organization,
+                    Type = RefundRequestType.Organization,
                     OrganizationId = "org_1234567",
                 },
             },
@@ -92,7 +92,7 @@ CreateRefundRequest req = new CreateRefundRequest() {
                     Value = "10.00",
                 },
                 Source = new RefundRequestSource() {
-                    Type = Mollie.Models.Components.Type.Organization,
+                    Type = RefundRequestType.Organization,
                     OrganizationId = "org_1234567",
                 },
             },

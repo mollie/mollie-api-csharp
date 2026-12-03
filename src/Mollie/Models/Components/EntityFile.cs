@@ -60,7 +60,7 @@ namespace Mollie.Models.Components
         public long SizeInBytes { get; set; } = default!;
 
         [JsonProperty("purpose")]
-        public Purpose Purpose { get; set; } = default!;
+        public EntityFilePurpose Purpose { get; set; } = default!;
 
         /// <summary>
         /// The identifier referring to the <a href="get-profile">profile</a> this entity belongs to.
