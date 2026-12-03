@@ -1,4 +1,4 @@
-# Purpose
+# EntityFilePurpose
 
 The purpose of the file.
 
@@ -7,10 +7,10 @@ The purpose of the file.
 ```csharp
 using Mollie.Models.Components;
 
-var value = Purpose.DisputeEvidence;
+var value = EntityFilePurpose.DisputeEvidence;
 
 // Open enum: use .Of() to create instances from custom string values
-var custom = Purpose.Of("custom_value");
+var custom = EntityFilePurpose.Of("custom_value");
 ```
 
 

@@ -20,7 +20,7 @@ namespace Mollie.Models.Components
     public class RefundRequestSource
     {
         [JsonProperty("type")]
-        public Models.Components.Type? Type { get; set; }
+        public RefundRequestType? Type { get; set; }
 
         [JsonProperty("organizationId")]
         public string? OrganizationId { get; set; }

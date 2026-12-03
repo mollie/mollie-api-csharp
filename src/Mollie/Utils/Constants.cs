@@ -23,7 +23,7 @@ namespace Mollie.Utils
         /// <summary>
         /// The version of the SDK.
         /// </summary>
-        public const string SdkVersion = "1.5.0";
+        public const string SdkVersion = "1.6.0";
 
         /// <summary>
         /// The version of the SDK generator used to create this SDK.

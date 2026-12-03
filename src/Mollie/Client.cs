@@ -73,6 +73,10 @@ namespace Mollie
 
         public ITerminals Terminals { get; }
 
+        public IDisputes Disputes { get; }
+
+        public IFiles Files { get; }
+
         public IDelayedRouting DelayedRouting { get; }
 
         public ICustomers Customers { get; }
@@ -201,6 +205,14 @@ namespace Mollie
         /// </summary>
         public ITerminals Terminals { get; private set; }
         /// <summary>
+        /// The Disputes sub-SDK.
+        /// </summary>
+        public IDisputes Disputes { get; private set; }
+        /// <summary>
+        /// The Files sub-SDK.
+        /// </summary>
+        public IFiles Files { get; private set; }
+        /// <summary>
         /// The DelayedRouting sub-SDK.
         /// </summary>
         public IDelayedRouting DelayedRouting { get; private set; }
@@ -299,6 +311,10 @@ namespace Mollie
             PaymentLinks = new PaymentLinks(SDKConfiguration);
 
             Terminals = new Terminals(SDKConfiguration);
+
+            Disputes = new Disputes(SDKConfiguration);
+
+            Files = new Files(SDKConfiguration);
 
             DelayedRouting = new DelayedRouting(SDKConfiguration);
 
@@ -448,6 +464,10 @@ namespace Mollie
             PaymentLinks = new PaymentLinks(SDKConfiguration);
 
             Terminals = new Terminals(SDKConfiguration);
+
+            Disputes = new Disputes(SDKConfiguration);
+
+            Files = new Files(SDKConfiguration);
 
             DelayedRouting = new DelayedRouting(SDKConfiguration);
 

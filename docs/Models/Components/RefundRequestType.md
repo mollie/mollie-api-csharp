@@ -1,4 +1,4 @@
-# Type
+# RefundRequestType
 
 The type of source. Currently only the source type `organization` is supported.
 
@@ -7,7 +7,7 @@ The type of source. Currently only the source type `organization` is supported.
 ```csharp
 using Mollie.Models.Components;
 
-var value = Type.Organization;
+var value = RefundRequestType.Organization;
 ```
 
 
