@@ -53,6 +53,10 @@ namespace Mollie
 
         public IBalanceTransfers BalanceTransfers { get; }
 
+        public IInvoiceTemplates InvoiceTemplates { get; }
+
+        public ITaxSchemes TaxSchemes { get; }
+
         public IPayments Payments { get; }
 
         public IUnmatchedCreditTransfers UnmatchedCreditTransfers { get; }
@@ -164,6 +168,14 @@ namespace Mollie
         /// The BalanceTransfers sub-SDK.
         /// </summary>
         public IBalanceTransfers BalanceTransfers { get; private set; }
+        /// <summary>
+        /// The InvoiceTemplates sub-SDK.
+        /// </summary>
+        public IInvoiceTemplates InvoiceTemplates { get; private set; }
+        /// <summary>
+        /// The TaxSchemes sub-SDK.
+        /// </summary>
+        public ITaxSchemes TaxSchemes { get; private set; }
         /// <summary>
         /// The Payments sub-SDK.
         /// </summary>
@@ -291,6 +303,10 @@ namespace Mollie
             WebhookEvents = new WebhookEvents(SDKConfiguration);
 
             BalanceTransfers = new BalanceTransfers(SDKConfiguration);
+
+            InvoiceTemplates = new InvoiceTemplates(SDKConfiguration);
+
+            TaxSchemes = new TaxSchemes(SDKConfiguration);
 
             Payments = new Payments(SDKConfiguration);
 
@@ -444,6 +460,10 @@ namespace Mollie
             WebhookEvents = new WebhookEvents(SDKConfiguration);
 
             BalanceTransfers = new BalanceTransfers(SDKConfiguration);
+
+            InvoiceTemplates = new InvoiceTemplates(SDKConfiguration);
+
+            TaxSchemes = new TaxSchemes(SDKConfiguration);
 
             Payments = new Payments(SDKConfiguration);
 
