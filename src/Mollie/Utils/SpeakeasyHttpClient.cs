@@ -67,7 +67,7 @@ namespace Mollie.Utils
                 {
                     foreach (var h in request.Content.Headers)
                     {
-                        clone.Content.Headers.Add(h.Key, h.Value);
+                        clone.Content.Headers.TryAddWithoutValidation(h.Key, h.Value);
                     }
                 }
             }

@@ -90,7 +90,7 @@ var res = await sdk.Transfers.CreateAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 422, 429                           | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 401, 422, 429                      | application/hal+json               |
 | Mollie.Models.Errors.ErrorResponse | 503                                | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
@@ -170,5 +170,5 @@ var res = await sdk.Transfers.GetAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 404, 429                           | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |

@@ -64,7 +64,7 @@ var res = await sdk.Reports.CreateAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 400, 403, 422, 429                 | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 403, 422, 429            | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## Get
@@ -159,5 +159,5 @@ var res = await sdk.Reports.GetAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 400, 403, 404, 429                 | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 403, 404, 429            | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
