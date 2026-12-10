@@ -19,6 +19,9 @@ namespace Mollie.Utils
 
     internal static class URLBuilder
     {
+        internal const string PathReservedChars = ":/[]@!$&'()*+,;=";
+        internal const string QueryReservedChars = ":/?[]@!$&'()*+,;=";
+
         public static string Build(string baseUrl, string relativeUrl, object? request, List<string>? allowEmptyValue = null)
         {
             var url = baseUrl;
@@ -59,7 +62,7 @@ namespace Mollie.Utils
             foreach (var key in parameters.Keys)
             {
                 var escaped = allowReservedNames != null && allowReservedNames.Contains(key)
-                    ? EscapeExceptReserved(parameters[key])
+                    ? EscapeExceptReserved(parameters[key], PathReservedChars)
                     : Uri.EscapeDataString(parameters[key]);
                 url = url.Replace($"{{{key}}}", escaped);
             }
@@ -81,7 +84,7 @@ namespace Mollie.Utils
                 {
                     var stringValue = Utilities.ToString(values[i]);
                     var encoded = reservedPositions != null && reservedPositions.Contains(i)
-                        ? EscapeExceptReserved(stringValue)
+                        ? EscapeExceptReserved(stringValue, QueryReservedChars)
                         : WebUtility.UrlEncode(stringValue);
                     queries.Add($"{key}={encoded}");
                 }
@@ -118,9 +121,8 @@ namespace Mollie.Utils
             }
         }
 
-        internal static string EscapeExceptReserved(string value)
+        internal static string EscapeExceptReserved(string value, string reservedChars)
         {
-            const string reservedChars = ":/?#[]@!$&'()*+,;=";
             var sb = new StringBuilder(value.Length);
             foreach (var b in Encoding.UTF8.GetBytes(value))
             {

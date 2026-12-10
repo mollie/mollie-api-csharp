@@ -62,7 +62,7 @@ var res = await sdk.Customers.CreateAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 404, 429                           | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## List
@@ -119,7 +119,7 @@ while(res != null)
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 400, 404, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 404, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## Get
@@ -167,7 +167,7 @@ var res = await sdk.Customers.GetAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 404, 429                           | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## Update
@@ -249,7 +249,7 @@ var res = await sdk.Customers.UpdateAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 404, 429                           | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## Delete
@@ -297,7 +297,7 @@ var res = await sdk.Customers.DeleteAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 404, 429                           | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## CreatePayment
@@ -2305,7 +2305,7 @@ var res = await sdk.Customers.CreatePaymentAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 422, 429                           | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 401, 422, 429                      | application/hal+json               |
 | Mollie.Models.Errors.ErrorResponse | 503                                | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
@@ -2433,5 +2433,5 @@ while(res != null)
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 400, 429                           | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 429                      | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |

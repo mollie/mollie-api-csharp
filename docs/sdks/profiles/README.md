@@ -100,7 +100,7 @@ var res = await sdk.Profiles.CreateAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 403, 422, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 401, 403, 422, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## List
@@ -153,7 +153,7 @@ while(res != null)
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 400, 429                           | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 429                      | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## Get
@@ -201,7 +201,7 @@ var res = await sdk.Profiles.GetAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 404, 410, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 401, 404, 410, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## Update
@@ -298,7 +298,7 @@ var res = await sdk.Profiles.UpdateAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 403, 404, 410, 422, 429            | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 401, 403, 404, 410, 422, 429       | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## Delete
@@ -343,7 +343,7 @@ var res = await sdk.Profiles.DeleteAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 404, 410, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 401, 404, 410, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## GetCurrent
@@ -390,5 +390,5 @@ var res = await sdk.Profiles.GetCurrentAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 429                                | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 401, 429                           | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |

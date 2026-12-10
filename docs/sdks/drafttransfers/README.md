@@ -93,7 +93,7 @@ var res = await sdk.DraftTransfers.CreateAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 400, 422, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 422, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## List
@@ -155,7 +155,7 @@ while(res != null)
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 400, 429                           | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 429                      | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## Get
@@ -289,7 +289,7 @@ var res = await sdk.DraftTransfers.GetAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 404, 429                           | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## Cancel
@@ -348,5 +348,5 @@ var res = await sdk.DraftTransfers.CancelAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 404, 422, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 401, 404, 422, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |

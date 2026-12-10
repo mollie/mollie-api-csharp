@@ -13,6 +13,8 @@ namespace Mollie.Utils.Retries
     using System;
     using System.Net.Http;
     using System.Collections.Generic;
+    using System.Runtime.ExceptionServices;
+    using System.Threading;
     using System.Threading.Tasks;
     using Models.Errors;
 
@@ -24,6 +26,7 @@ namespace Mollie.Utils.Retries
         private Func<Task<HttpResponseMessage>> action;
         private RetryConfig retryConfig;
         private List<string> statusCodes;
+        private CancellationToken cancellationToken;
 
         /// <summary>
         /// Initializes a new instance of the <see cref="Retries"/> class.
@@ -31,12 +34,14 @@ namespace Mollie.Utils.Retries
         /// <param name="action">The HTTP action to execute and potentially retry.</param>
         /// <param name="retryConfig">The retry configuration specifying strategy and backoff parameters.</param>
         /// <param name="statusCodes">The list of HTTP status codes that should trigger retries.</param>
+        /// <param name="cancellationToken">The token that cancels the current attempt and the delay before the next one.</param>
         /// <exception cref="ArgumentException">Thrown when the statusCodes list is empty.</exception>
-        public Retries(Func<Task<HttpResponseMessage>> action, RetryConfig retryConfig, List<string> statusCodes)
+        public Retries(Func<Task<HttpResponseMessage>> action, RetryConfig retryConfig, List<string> statusCodes, CancellationToken cancellationToken = default)
         {
             this.action = action;
             this.retryConfig = retryConfig;
             this.statusCodes = statusCodes;
+            this.cancellationToken = cancellationToken;
 
             if (statusCodes.Count == 0)
             {
@@ -120,7 +125,7 @@ namespace Mollie.Utils.Retries
             }
             catch (Exception ex)
             {
-                if ((ex is HttpRequestException || ex is TaskCanceledException) && retryConfig.RetryConnectionErrors)
+                if ((ex is HttpRequestException || ex is TaskCanceledException) && retryConfig.RetryConnectionErrors && !cancellationToken.IsCancellationRequested)
                 {
                     throw new RetryableException(ex);
                 }
@@ -146,7 +151,7 @@ namespace Mollie.Utils.Retries
                 {
                     if (long.TryParse(retryAfter, out var seconds) && seconds >= 0)
                     {
-                        return seconds * 1000;
+                        return Math.Min(seconds, int.MaxValue / 1000L) * 1000;
                     }
                     if (DateTimeOffset.TryParse(retryAfter, out var retryDate))
                     {
@@ -176,6 +181,7 @@ namespace Mollie.Utils.Retries
                 }
                 catch (PermanentException ex)
                 {
+                    ExceptionDispatchInfo.Capture(ex.InnerException!).Throw();
                     throw ex.InnerException!;
                 }
                 catch (RetryableException ex)
@@ -201,7 +207,7 @@ namespace Mollie.Utils.Retries
                         intervalMs = (long)computed;
                     }
 
-                    await Task.Delay((int)intervalMs);
+                    await Task.Delay((int)Math.Min(Math.Min(intervalMs, backoff.MaxIntervalMs), int.MaxValue), cancellationToken);
                     numAttempts += 1;
                 }
                 catch (Exception)
