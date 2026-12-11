@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 976c8649-45e4-46d8-8361-1ba937e9882e
 management:
-  docChecksum: d18aed5b740efca74654d9ffc821fc67
+  docChecksum: 497f6e7a379fcf6a01a218a78fcf0924
   docVersion: 1.0.0
   speakeasyVersion: 1.814.2
   generationVersion: 2.970.2
-  releaseVersion: 1.6.2
-  configChecksum: bafeb046b053841122fd00305082c2f3
+  releaseVersion: 1.6.3
+  configChecksum: bee8fc56a3b41b32a3ee77e7789764e3
   repoURL: https://github.com/mollie/mollie-api-csharp.git
   installationURL: https://github.com/mollie/mollie-api-csharp
   published: true
 persistentEdits:
-  generation_id: cf5eeb29-7fd8-42f7-8e73-bfc80e80d4ef
-  pristine_commit_hash: b9f8e6d78973db237e06e0cea78ff46c936e576a
-  pristine_tree_hash: bdd32d4ad0f8044a682b2c76112b98c930ad24ff
+  generation_id: 02a4b820-c28a-4ad7-a495-278a140c19f9
+  pristine_commit_hash: e311208618abf445fcf703d929f5082a23967104
+  pristine_tree_hash: d94d5e96ae13b7a2b9b006edcc2cecfd1cb914ab
 features:
   csharp:
     additionalDependencies: 0.1.0
@@ -1548,8 +1548,8 @@ trackedFiles:
     pristine_git_object: b385e2d73253f344afd27a8e73f7fbaa180c8db4
   docs/Models/Components/MethodResponse.md:
     id: 873d4042d3f3
-    last_write_checksum: sha1:4716e0cc9dd33796cae3f6bd2110ac35e77f8ea6
-    pristine_git_object: 5bd6c21c84d959ccd36e323798739cd7269cee81
+    last_write_checksum: sha1:3f40e63cb9aae8cbf8a83f64851f94cb8decbbb1
+    pristine_git_object: 9fc1b2191979f008c1afa5b254cd25a1a42ef622
   docs/Models/Components/MethodStatus.md:
     id: 8500736ee9e2
     last_write_checksum: sha1:bbb65dc86a9e9b13d357694a17fa373f05644761
@@ -6044,8 +6044,8 @@ trackedFiles:
     pristine_git_object: 1029ddface078eb6ffa22a8dfd5dbf88e54c2e29
   src/Mollie/Models/Components/MethodResponse.cs:
     id: 516aadebcace
-    last_write_checksum: sha1:1b3e4d3eb238e75c452c4d6ecd544205a761687c
-    pristine_git_object: 0282cadd0cd0347645c7c60adc79bafa91a68d78
+    last_write_checksum: sha1:9588ab8fd91e70bce24e4ec0d8acbbff5c900a5f
+    pristine_git_object: 6bf253339ce22f194ffb00a81c75134b23d53128
   src/Mollie/Models/Components/MethodStatus.cs:
     id: 85c969297a0a
     last_write_checksum: sha1:e261da0306028e7500497c69df5f935f12f13690
@@ -8816,8 +8816,8 @@ trackedFiles:
     pristine_git_object: 6ced5efc260fe6df498f7ef4b07a703491471f56
   src/Mollie/Mollie.csproj:
     id: 4e1ba3c4c19f
-    last_write_checksum: sha1:fbde20243a18a56d95d4fe6350fa529a377cb95a
-    pristine_git_object: fbf74dabaeeb1efdc9aba25cbc13283d680e08e2
+    last_write_checksum: sha1:f8e0e1b89a82743a21bd94c4b99a4940149894b3
+    pristine_git_object: 3d7612e05f3ca71517f0561671be0dba2c1a0968
   src/Mollie/Oauth.cs:
     id: 30e84731aeeb
     last_write_checksum: sha1:e38b5c5dfa7e64e7fd5487707f6c0226f81bc4b9
@@ -8860,8 +8860,8 @@ trackedFiles:
     pristine_git_object: 1156c07d29d77a7fab4845412f2d8bc461e561a2
   src/Mollie/SDKConfig.cs:
     id: bb24f47797f4
-    last_write_checksum: sha1:fc09e5f09ddb1136993c362a36e3fa2caaee1880
-    pristine_git_object: 98361a0743e06082f5b5feed793f1b6441f4980f
+    last_write_checksum: sha1:1e3361e3f967800df4804bd16e7d96a66cf63b9d
+    pristine_git_object: 0388f5976db353ce60726cc9b2b196945d3046c3
   src/Mollie/SalesInvoices.cs:
     id: d2caeb4c8a1f
     last_write_checksum: sha1:b59179727f634e75cbc60cacb749a432c2367d54
@@ -8900,8 +8900,8 @@ trackedFiles:
     pristine_git_object: cbdd3e7e8aaafc3894ea7854f92b4da5be492cbb
   src/Mollie/Utils/Constants.cs:
     id: af7ef427b9ab
-    last_write_checksum: sha1:2b2b109948e0cfa090130dcc4d77fcd45e7cefb9
-    pristine_git_object: 5524b146c8341bbe9f406618f003bcfd86a3ed2c
+    last_write_checksum: sha1:b2e2ff121b7b714ea2566dc1f1ea3031b1adf087
+    pristine_git_object: da8ac65990c6562b0be84db5619513ee914a563a
   src/Mollie/Utils/DecimalStrConverter.cs:
     id: 879a0d1b288a
     last_write_checksum: sha1:dc9581c05fb4f79c6ce9595cc9de4befc2d43a79
@@ -14859,157 +14859,17 @@ examples:
 examplesVersion: 1.0.2
 releaseNotes: |
   ## Csharp SDK Changes:
-  * `Client.Oauth.Generate()`:  `error.status[401]` **Added**
-  * `Client.Oauth.Revoke()`:  `error.status[401]` **Added**
-  * `Client.Balances.List()`:  `error.status[401]` **Added**
-  * `Client.Balances.Get()`:  `error.status[401]` **Added**
-  * `Client.Balances.GetPrimary()`:  `error.status[401]` **Added**
-  * `Client.Balances.GetReport()`:  `error.status[401]` **Added**
-  * `Client.Balances.ListTransactions()`:  `error.status[401]` **Added**
-  * `Client.Reports.Create()`:  `error.status[401]` **Added**
-  * `Client.Reports.Get()`:  `error.status[401]` **Added**
-  * `Client.Settlements.List()`:  `error.status[401]` **Added**
-  * `Client.Settlements.Get()`:  `error.status[401]` **Added**
-  * `Client.Settlements.GetOpen()`:  `error.status[401]` **Added**
-  * `Client.Settlements.GetNext()`:  `error.status[401]` **Added**
-  * `Client.Settlements.ListPayments()`:  `error.status[401]` **Added**
-  * `Client.Settlements.ListCaptures()`:  `error.status[401]` **Added**
-  * `Client.Settlements.ListRefunds()`:  `error.status[401]` **Added**
-  * `Client.Settlements.ListChargebacks()`:  `error.status[401]` **Added**
-  * `Client.Invoices.List()`:  `error.status[401]` **Added**
-  * `Client.Invoices.Get()`:  `error.status[401]` **Added**
-  * `Client.Permissions.List()`:  `error.status[401]` **Added**
-  * `Client.Permissions.Get()`:  `error.status[401]` **Added**
-  * `Client.Organizations.Get()`:  `error.status[401]` **Added**
-  * `Client.Organizations.GetCurrent()`:  `error.status[401]` **Added**
-  * `Client.Organizations.GetPartner()`:  `error.status[401]` **Added**
-  * `Client.Profiles.Create()`:  `error.status[401]` **Added**
-  * `Client.Profiles.List()`:  `error.status[401]` **Added**
-  * `Client.Profiles.Get()`:  `error.status[401]` **Added**
-  * `Client.Profiles.Update()`:  `error.status[401]` **Added**
-  * `Client.Profiles.Delete()`:  `error.status[401]` **Added**
-  * `Client.Profiles.GetCurrent()`:  `error.status[401]` **Added**
-  * `Client.Onboarding.Get()`:  `error.status[401]` **Added**
-  * `Client.Onboarding.Submit()`:  `error.status[401]` **Added**
-  * `Client.Capabilities.List()`:  `error.status[401]` **Added**
-  * `Client.Clients.List()`:  `error.status[401]` **Added**
-  * `Client.Clients.Get()`:  `error.status[401]` **Added**
-  * `Client.Clients.GetBillingConfiguration()`:  `error.status[401]` **Added**
-  * `Client.Clients.UpdateBillingConfiguration()`:  `error.status[401]` **Added**
-  * `Client.ClientLinks.Create()`:  `error.status[401]` **Added**
-  * `Client.Webhooks.Create()`:  `error.status[401]` **Added**
-  * `Client.Webhooks.List()`:  `error.status[401]` **Added**
-  * `Client.Webhooks.Update()`:  `error.status[401]` **Added**
-  * `Client.Webhooks.Get()`:  `error.status[401]` **Added**
-  * `Client.Webhooks.Delete()`:  `error.status[401]` **Added**
-  * `Client.Webhooks.Test()`:  `error.status[401]` **Added**
-  * `Client.WebhookEvents.Get()`:  `error.status[401]` **Added**
-  * `Client.BalanceTransfers.Create()`:  `error.status[401]` **Added**
-  * `Client.BalanceTransfers.List()`:  `error.status[401]` **Added**
-  * `Client.BalanceTransfers.Get()`:  `error.status[401]` **Added**
-  * `Client.InvoiceTemplates.Create()`:  `error.status[401]` **Added**
-  * `Client.InvoiceTemplates.List()`:  `error.status[401]` **Added**
-  * `Client.InvoiceTemplates.Get()`:  `error.status[401]` **Added**
-  * `Client.InvoiceTemplates.Update()`:  `error.status[401]` **Added**
-  * `Client.InvoiceTemplates.Delete()`:  `error.status[401]` **Added**
-  * `Client.TaxSchemes.Create()`:  `error.status[401]` **Added**
-  * `Client.TaxSchemes.List()`:  `error.status[401]` **Added**
-  * `Client.TaxSchemes.Get()`:  `error.status[401]` **Added**
-  * `Client.TaxSchemes.Update()`:  `error.status[401]` **Added**
-  * `Client.TaxSchemes.Delete()`:  `error.status[401]` **Added**
-  * `Client.Payments.Create()`:  `error.status[401]` **Added**
-  * `Client.Payments.List()`:  `error.status[401]` **Added**
-  * `Client.Payments.Get()`:  `error.status[401]` **Added**
-  * `Client.Payments.Update()`:  `error.status[401]` **Added**
-  * `Client.Payments.Cancel()`:  `error.status[401]` **Added**
-  * `Client.Payments.ReleaseAuthorization()`:  `error.status[401]` **Added**
-  * `Client.UnmatchedCreditTransfers.List()`:  `error.status[401]` **Added**
-  * `Client.UnmatchedCreditTransfers.Get()`:  `error.status[401]` **Added**
-  * `Client.UnmatchedCreditTransfers.Match()`:  `error.status[401]` **Added**
-  * `Client.UnmatchedCreditTransfers.Return()`:  `error.status[401]` **Added**
-  * `Client.CheckoutSessions.Create()`:  `error.status[401]` **Added**
-  * `Client.CheckoutSessions.Get()`:  `error.status[401]` **Added**
-  * `Client.Methods.List()`:  `error.status[401]` **Added**
-  * `Client.Methods.All()`:  `error.status[401]` **Added**
-  * `Client.Methods.Get()`:  `error.status[401]` **Added**
-  * `Client.Methods.Enable()`:  `error.status[401]` **Added**
-  * `Client.Methods.Disable()`:  `error.status[401]` **Added**
-  * `Client.Methods.EnableIssuer()`:  `error.status[401]` **Added**
-  * `Client.Methods.DisableIssuer()`:  `error.status[401]` **Added**
-  * `Client.Refunds.Create()`:  `error.status[401]` **Added**
-  * `Client.Refunds.List()`:  `error.status[401]` **Added**
-  * `Client.Refunds.Get()`:  `error.status[401]` **Added**
-  * `Client.Refunds.Cancel()`:  `error.status[401]` **Added**
-  * `Client.Refunds.All()`:  `error.status[401]` **Added**
-  * `Client.Chargebacks.List()`:  `error.status[401]` **Added**
-  * `Client.Chargebacks.Get()`:  `error.status[401]` **Added**
-  * `Client.Chargebacks.All()`:  `error.status[401]` **Added**
-  * `Client.Captures.Create()`:  `error.status[401]` **Added**
-  * `Client.Captures.List()`:  `error.status[401]` **Added**
-  * `Client.Captures.Get()`:  `error.status[401]` **Added**
-  * `Client.Wallets.RequestApplePaySession()`:  `error.status[401]` **Added**
-  * `Client.PaymentLinks.Create()`:  `error.status[401]` **Added**
-  * `Client.PaymentLinks.List()`:  `error.status[401]` **Added**
-  * `Client.PaymentLinks.Get()`:  `error.status[401]` **Added**
-  * `Client.PaymentLinks.Update()`:  `error.status[401]` **Added**
-  * `Client.PaymentLinks.Delete()`:  `error.status[401]` **Added**
-  * `Client.PaymentLinks.ListPayments()`:  `error.status[401]` **Added**
-  * `Client.Terminals.List()`:  `error.status[401]` **Added**
-  * `Client.Terminals.Get()`:  `error.status[401]` **Added**
-  * `Client.Terminals.TerminalsRequestPairingCode()`:  `error.status[401]` **Added**
-  * `Client.Terminals.TerminalsListPairingCodes()`:  `error.status[401]` **Added**
-  * `Client.Terminals.TerminalsGetPairingCode()`:  `error.status[401]` **Added**
-  * `Client.Terminals.TerminalsRevokePairingCode()`:  `error.status[401]` **Added**
-  * `Client.Disputes.ListForPayment()`:  `error.status[401]` **Added**
-  * `Client.Disputes.List()`:  `error.status[401]` **Added**
-  * `Client.Disputes.Get()`:  `error.status[401]` **Added**
-  * `Client.Disputes.ListDefenses()`:  `error.status[401]` **Added**
-  * `Client.Disputes.GetDefense()`:  `error.status[401]` **Added**
-  * `Client.Files.List()`:  `error.status[401]` **Added**
-  * `Client.Files.Upload()`:  `error.status[401]` **Added**
-  * `Client.Files.Get()`:  `error.status[401]` **Added**
-  * `Client.DelayedRouting.Create()`:  `error.status[401]` **Added**
-  * `Client.DelayedRouting.List()`:  `error.status[401]` **Added**
-  * `Client.DelayedRouting.Get()`:  `error.status[401]` **Added**
-  * `Client.Customers.Create()`:  `error.status[401]` **Added**
-  * `Client.Customers.List()`:  `error.status[401]` **Added**
-  * `Client.Customers.Get()`:  `error.status[401]` **Added**
-  * `Client.Customers.Update()`:  `error.status[401]` **Added**
-  * `Client.Customers.Delete()`:  `error.status[401]` **Added**
-  * `Client.Customers.CreatePayment()`:  `error.status[401]` **Added**
-  * `Client.Customers.ListPayments()`:  `error.status[401]` **Added**
-  * `Client.Mandates.Create()`:  `error.status[401]` **Added**
-  * `Client.Mandates.List()`:  `error.status[401]` **Added**
-  * `Client.Mandates.Get()`:  `error.status[401]` **Added**
-  * `Client.Mandates.Revoke()`:  `error.status[401]` **Added**
-  * `Client.Subscriptions.Create()`:  `error.status[401]` **Added**
-  * `Client.Subscriptions.List()`:  `error.status[401]` **Added**
-  * `Client.Subscriptions.Get()`:  `error.status[401]` **Added**
-  * `Client.Subscriptions.Update()`:  `error.status[401]` **Added**
-  * `Client.Subscriptions.Cancel()`:  `error.status[401]` **Added**
-  * `Client.Subscriptions.All()`:  `error.status[401]` **Added**
-  * `Client.Subscriptions.ListPayments()`:  `error.status[401]` **Added**
-  * `Client.SalesInvoices.Create()`:  `error.status[401]` **Added**
-  * `Client.SalesInvoices.List()`:  `error.status[401]` **Added**
-  * `Client.SalesInvoices.Get()`:  `error.status[401]` **Added**
-  * `Client.SalesInvoices.Update()`:  `error.status[401]` **Added**
-  * `Client.SalesInvoices.Delete()`:  `error.status[401]` **Added**
-  * `Client.Accounts.CreateAccount()`:  `error.status[401]` **Added**
-  * `Client.Accounts.ListAccounts()`:  `error.status[401]` **Added**
-  * `Client.Accounts.GetAccount()`:  `error.status[401]` **Added**
-  * `Client.Accounts.List()`:  `error.status[401]` **Added**
-  * `Client.Accounts.Get()`:  `error.status[401]` **Added**
-  * `Client.Transfers.Create()`:  `error.status[401]` **Added**
-  * `Client.Transfers.Get()`:  `error.status[401]` **Added**
-  * `Client.VerifyPayee.Create()`:  `error.status[401]` **Added**
-  * `Client.DraftTransfers.Create()`:  `error.status[401]` **Added**
-  * `Client.DraftTransfers.List()`:  `error.status[401]` **Added**
-  * `Client.DraftTransfers.Get()`:  `error.status[401]` **Added**
-  * `Client.DraftTransfers.Cancel()`:  `error.status[401]` **Added**
-  * `Client.Payouts.Create()`:  `error.status[401]` **Added**
-  * `Client.Payouts.List()`:  `error.status[401]` **Added**
-  * `Client.Payouts.Get()`:  `error.status[401]` **Added**
-  * `Client.Payouts.Cancel()`:  `error.status[401]` **Added**
+  * `Client.Settlements.ListPayments()`:  `response.Embedded.Payments[].Method` **Changed**
+  * `Client.WebhookEvents.Get()`:  `response.Embedded.Entity.union(payment-response).Method` **Changed**
+  * `Client.Payments.Create()`:  `response.method` **Changed**
+  * `Client.Payments.List()`:  `response.Embedded.Payments[].Method` **Changed**
+  * `Client.Payments.Get()`:  `response.method` **Changed**
+  * `Client.Payments.Update()`:  `response.method` **Changed**
+  * `Client.Payments.Cancel()`:  `response.method` **Changed**
+  * `Client.PaymentLinks.ListPayments()`:  `response.Embedded.Payments[].Method` **Changed**
+  * `Client.Customers.CreatePayment()`:  `response.method` **Changed**
+  * `Client.Customers.ListPayments()`:  `response.Embedded.Payments[].Method` **Changed**
+  * `Client.Subscriptions.ListPayments()`:  `response.Embedded.Payments[].Method` **Changed**
 generatedFiles:
   - .gitattributes
   - Mollie.sln
