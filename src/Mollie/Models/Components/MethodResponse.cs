@@ -56,10 +56,12 @@ namespace Mollie.Models.Components
         public static readonly MethodResponse Vipps = new MethodResponse("vipps");
         public static readonly MethodResponse Voucher = new MethodResponse("voucher");
         public static readonly MethodResponse Wero = new MethodResponse("wero");
+        public static readonly MethodResponse Giropay = new MethodResponse("giropay");
         public static readonly MethodResponse Klarnapaylater = new MethodResponse("klarnapaylater");
         public static readonly MethodResponse Klarnapaynow = new MethodResponse("klarnapaynow");
         public static readonly MethodResponse Klarnasliceit = new MethodResponse("klarnasliceit");
         public static readonly MethodResponse Payconiq = new MethodResponse("payconiq");
+        public static readonly MethodResponse Sofort = new MethodResponse("sofort");
 
         private static readonly Dictionary <string, MethodResponse> _knownValues =
             new Dictionary <string, MethodResponse> ()
@@ -100,10 +102,12 @@ namespace Mollie.Models.Components
                 ["vipps"] = Vipps,
                 ["voucher"] = Voucher,
                 ["wero"] = Wero,
+                ["giropay"] = Giropay,
                 ["klarnapaylater"] = Klarnapaylater,
                 ["klarnapaynow"] = Klarnapaynow,
                 ["klarnasliceit"] = Klarnasliceit,
-                ["payconiq"] = Payconiq
+                ["payconiq"] = Payconiq,
+                ["sofort"] = Sofort
             };
 
         private static readonly ConcurrentDictionary<string, MethodResponse> _values =
