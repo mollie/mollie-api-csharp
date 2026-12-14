@@ -46,7 +46,9 @@ namespace Mollie.Utils
             var queryParams = SerializeQueryParams(serializedQuery, allowReservedQueryPositions);
             if (queryParams != "")
             {
-                url += $"?{queryParams}";
+                var queryStart = url.IndexOf('?');
+                var separator = queryStart < 0 ? "?" : queryStart == url.Length - 1 ? "" : "&";
+                url += separator + queryParams;
             }
 
             if (pathAndFragment.Length == 2)

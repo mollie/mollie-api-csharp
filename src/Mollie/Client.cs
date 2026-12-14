@@ -520,7 +520,7 @@ namespace Mollie
         /// </summary>
         public class SDKBuilder
         {
-            private SDKConfig _sdkConfig = new SDKConfig(client: new SpeakeasyHttpClient());
+            private SDKConfig _sdkConfig = new SDKConfig(client: null, createDefaultClient: false);
 
             public SDKBuilder() { }
 
@@ -615,6 +615,7 @@ namespace Mollie
             /// </summary>
             public Client Build()
             {
+              _sdkConfig.Client ??= new SpeakeasyHttpClient();
               return new Client(_sdkConfig);
             }
 
