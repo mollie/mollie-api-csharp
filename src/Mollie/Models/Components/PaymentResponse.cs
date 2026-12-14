@@ -257,8 +257,14 @@ namespace Mollie.Models.Components
         [JsonProperty("mandateId")]
         public string? MandateId { get; set; } = null;
 
+        /// <summary>
+        /// The ID of the <a href="get-customer">customer</a> the payment is being created for. This is used primarily for recurring<br/>
+        /// payments, but can also be used on regular payments to enable single-click payments.<br/>
+        /// <br/>
+        /// If `sequenceType` is set to `recurring`, this field is required.
+        /// </summary>
         [JsonProperty("customerId")]
-        public string? CustomerId { get; set; }
+        public string? CustomerId { get; set; } = null;
 
         /// <summary>
         /// The identifier referring to the <a href="get-profile">profile</a> this entity belongs to.<br/>
