@@ -33,7 +33,7 @@ generation:
     generateNewTests: true
     skipResponseBodyAssertions: false
 csharp:
-  version: 1.6.4
+  version: 1.6.5
   additionalDependencies: []
   author: Speakeasy
   baseErrorName: BaseException
