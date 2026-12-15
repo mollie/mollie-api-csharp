@@ -56,7 +56,8 @@ namespace Mollie.Models.Components
     /// <summary>
     /// &gt; 🚧 Private beta<br/>
     /// &gt;<br/>
-    /// &gt; This property is currently in private beta, and the final specification may still change.<br/>
+    /// &gt; This feature of Mollie Components is in private beta. If you are interested in early access you can<br/>
+    /// &gt; <a href="mailto:mollie-components-beta@mollie.com">reach out to us</a>.<br/>
     /// <br/>
     /// Shipping information for the Checkout Session. Provide either `options` or `callbackUrl`, not both.<br/>
     /// <br/>
