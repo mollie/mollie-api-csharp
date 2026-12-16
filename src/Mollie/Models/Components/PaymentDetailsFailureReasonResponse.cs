@@ -18,7 +18,12 @@ namespace Mollie.Models.Components
     using System.Linq;
 
     /// <summary>
-    /// A failure code to help understand why the payment failed.
+    /// A failure code to help understand why the payment failed.<br/>
+    /// <br/>
+    /// Note: `Unknown reason` is a PPRO-specific fallback value and is returned<br/>
+    /// as-is (title case, with a space), unlike every other value in this enum.<br/>
+    /// It's distinct from `unknown_reason`, which is the equivalent fallback for<br/>
+    /// card payments.
     /// </summary>
     [JsonConverter(typeof(OpenEnumConverter))]
     public class PaymentDetailsFailureReasonResponse : IEquatable<PaymentDetailsFailureReasonResponse>, IOpenEnum<string>
@@ -31,13 +36,16 @@ namespace Mollie.Models.Components
         public static readonly PaymentDetailsFailureReasonResponse CardExpired = new PaymentDetailsFailureReasonResponse("card_expired");
         public static readonly PaymentDetailsFailureReasonResponse InactiveCard = new PaymentDetailsFailureReasonResponse("inactive_card");
         public static readonly PaymentDetailsFailureReasonResponse InsufficientFunds = new PaymentDetailsFailureReasonResponse("insufficient_funds");
+        public static readonly PaymentDetailsFailureReasonResponse InvalidAccount = new PaymentDetailsFailureReasonResponse("invalid_account");
         public static readonly PaymentDetailsFailureReasonResponse InvalidCvv = new PaymentDetailsFailureReasonResponse("invalid_cvv");
         public static readonly PaymentDetailsFailureReasonResponse InvalidCardHolderName = new PaymentDetailsFailureReasonResponse("invalid_card_holder_name");
         public static readonly PaymentDetailsFailureReasonResponse InvalidCardNumber = new PaymentDetailsFailureReasonResponse("invalid_card_number");
         public static readonly PaymentDetailsFailureReasonResponse InvalidCardType = new PaymentDetailsFailureReasonResponse("invalid_card_type");
         public static readonly PaymentDetailsFailureReasonResponse PossibleFraud = new PaymentDetailsFailureReasonResponse("possible_fraud");
         public static readonly PaymentDetailsFailureReasonResponse RefusedByIssuer = new PaymentDetailsFailureReasonResponse("refused_by_issuer");
-        public static readonly PaymentDetailsFailureReasonResponse UnknownReason = new PaymentDetailsFailureReasonResponse("unknown_reason");
+        public static readonly PaymentDetailsFailureReasonResponse ShopperBlockedCard = new PaymentDetailsFailureReasonResponse("shopper_blocked_card");
+        public static readonly PaymentDetailsFailureReasonResponse UnknownReasonLower = new PaymentDetailsFailureReasonResponse("unknown_reason");
+        public static readonly PaymentDetailsFailureReasonResponse UnknownReasonMixed = new PaymentDetailsFailureReasonResponse("Unknown reason");
 
         private static readonly Dictionary <string, PaymentDetailsFailureReasonResponse> _knownValues =
             new Dictionary <string, PaymentDetailsFailureReasonResponse> ()
@@ -50,13 +58,16 @@ namespace Mollie.Models.Components
                 ["card_expired"] = CardExpired,
                 ["inactive_card"] = InactiveCard,
                 ["insufficient_funds"] = InsufficientFunds,
+                ["invalid_account"] = InvalidAccount,
                 ["invalid_cvv"] = InvalidCvv,
                 ["invalid_card_holder_name"] = InvalidCardHolderName,
                 ["invalid_card_number"] = InvalidCardNumber,
                 ["invalid_card_type"] = InvalidCardType,
                 ["possible_fraud"] = PossibleFraud,
                 ["refused_by_issuer"] = RefusedByIssuer,
-                ["unknown_reason"] = UnknownReason
+                ["shopper_blocked_card"] = ShopperBlockedCard,
+                ["unknown_reason"] = UnknownReasonLower,
+                ["Unknown reason"] = UnknownReasonMixed
             };
 
         private static readonly ConcurrentDictionary<string, PaymentDetailsFailureReasonResponse> _values =

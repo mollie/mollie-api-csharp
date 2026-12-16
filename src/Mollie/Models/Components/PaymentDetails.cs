@@ -174,7 +174,12 @@ namespace Mollie.Models.Components
         public string? CardIssuer { get; set; } = null;
 
         /// <summary>
-        /// A failure code to help understand why the payment failed.
+        /// A failure code to help understand why the payment failed.<br/>
+        /// <br/>
+        /// Note: `Unknown reason` is a PPRO-specific fallback value and is returned<br/>
+        /// as-is (title case, with a space), unlike every other value in this enum.<br/>
+        /// It's distinct from `unknown_reason`, which is the equivalent fallback for<br/>
+        /// card payments.
         /// </summary>
         [JsonProperty("failureReason")]
         public PaymentDetailsFailureReasonResponse? FailureReason { get; set; } = null;

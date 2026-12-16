@@ -34,8 +34,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Create a new invoice template for your organization.<br/>
         /// <para>If set, this operation will use <see cref="Mollie.Models.Components.Security.AdvancedAccessToken"/> from the global security.</para>
@@ -68,8 +67,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Retrieve a paginated list of all invoice templates for your organization. If no invoice templates are available,<br/>
         /// the resulting array will be empty.<br/>
@@ -98,8 +96,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Retrieve a single invoice template by its ID.<br/>
         /// <para>If set, this operation will use <see cref="Mollie.Models.Components.Security.AdvancedAccessToken"/> from the global security.</para>
@@ -132,8 +129,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Update one or more fields of an invoice template. Fields that are omitted are left unchanged. Updating a template<br/>
         /// affects every client it is attached to.<br/>
@@ -161,8 +157,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Delete an invoice template. All client billing configurations referencing it are detached from it as part of the<br/>
         /// same operation.<br/>
@@ -210,8 +205,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Create a new invoice template for your organization.<br/>
         /// <para>If set, this operation will use <see cref="Mollie.Models.Components.Security.AdvancedAccessToken"/> from the global security.</para>
@@ -415,8 +409,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Retrieve a paginated list of all invoice templates for your organization. If no invoice templates are available,<br/>
         /// the resulting array will be empty.<br/>
@@ -641,8 +634,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Retrieve a single invoice template by its ID.<br/>
         /// <para>If set, this operation will use <see cref="Mollie.Models.Components.Security.AdvancedAccessToken"/> from the global security.</para>
@@ -840,8 +832,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Update one or more fields of an invoice template. Fields that are omitted are left unchanged. Updating a template<br/>
         /// affects every client it is attached to.<br/>
@@ -1014,8 +1005,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Delete an invoice template. All client billing configurations referencing it are detached from it as part of the<br/>
         /// same operation.<br/>

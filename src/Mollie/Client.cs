@@ -53,6 +53,8 @@ namespace Mollie
 
         public IBalanceTransfers BalanceTransfers { get; }
 
+        public IResellPricing ResellPricing { get; }
+
         public IInvoiceTemplates InvoiceTemplates { get; }
 
         public ITaxSchemes TaxSchemes { get; }
@@ -168,6 +170,10 @@ namespace Mollie
         /// The BalanceTransfers sub-SDK.
         /// </summary>
         public IBalanceTransfers BalanceTransfers { get; private set; }
+        /// <summary>
+        /// The ResellPricing sub-SDK.
+        /// </summary>
+        public IResellPricing ResellPricing { get; private set; }
         /// <summary>
         /// The InvoiceTemplates sub-SDK.
         /// </summary>
@@ -303,6 +309,8 @@ namespace Mollie
             WebhookEvents = new WebhookEvents(SDKConfiguration);
 
             BalanceTransfers = new BalanceTransfers(SDKConfiguration);
+
+            ResellPricing = new ResellPricing(SDKConfiguration);
 
             InvoiceTemplates = new InvoiceTemplates(SDKConfiguration);
 
@@ -460,6 +468,8 @@ namespace Mollie
             WebhookEvents = new WebhookEvents(SDKConfiguration);
 
             BalanceTransfers = new BalanceTransfers(SDKConfiguration);
+
+            ResellPricing = new ResellPricing(SDKConfiguration);
 
             InvoiceTemplates = new InvoiceTemplates(SDKConfiguration);
 

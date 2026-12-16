@@ -465,14 +465,14 @@ namespace Mollie
                 if(Utilities.IsContentTypeMatch("application/hal+json", contentType))
                 {
                     var httpResponseBody = await httpResponse.Content.ReadAsStringAsync(cancellationToken ?? CancellationToken.None);
-                    EntityChargeback obj;
+                    EntityChargebackEmbedded obj;
                     try
                     {
-                        obj = ResponseBodyDeserializer.DeserializeNotNull<EntityChargeback>(httpResponseBody, NullValueHandling.Ignore);
+                        obj = ResponseBodyDeserializer.DeserializeNotNull<EntityChargebackEmbedded>(httpResponseBody, NullValueHandling.Ignore);
                     }
                     catch (Exception ex)
                     {
-                        throw new ResponseValidationException("Failed to deserialize response body into EntityChargeback.", httpRequest, httpResponse, httpResponseBody, ex);
+                        throw new ResponseValidationException("Failed to deserialize response body into EntityChargebackEmbedded.", httpRequest, httpResponse, httpResponseBody, ex);
                     }
 
                     var response = new GetChargebackResponse()
@@ -483,7 +483,7 @@ namespace Mollie
                             Request = httpRequest
                         }
                     };
-                    response.EntityChargeback = obj;
+                    response.EntityChargebackEmbedded = obj;
                     return response;
                 }
 
