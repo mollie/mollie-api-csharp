@@ -2,6 +2,11 @@
 
 A failure code to help understand why the payment failed.
 
+Note: `Unknown reason` is a PPRO-specific fallback value and is returned
+as-is (title case, with a space), unlike every other value in this enum.
+It's distinct from `unknown_reason`, which is the equivalent fallback for
+card payments.
+
 ## Example Usage
 
 ```csharp
@@ -26,10 +31,13 @@ var custom = PaymentDetailsFailureReasonResponse.Of("custom_value");
 | `CardExpired`                  | card_expired                   |
 | `InactiveCard`                 | inactive_card                  |
 | `InsufficientFunds`            | insufficient_funds             |
+| `InvalidAccount`               | invalid_account                |
 | `InvalidCvv`                   | invalid_cvv                    |
 | `InvalidCardHolderName`        | invalid_card_holder_name       |
 | `InvalidCardNumber`            | invalid_card_number            |
 | `InvalidCardType`              | invalid_card_type              |
 | `PossibleFraud`                | possible_fraud                 |
 | `RefusedByIssuer`              | refused_by_issuer              |
-| `UnknownReason`                | unknown_reason                 |
+| `ShopperBlockedCard`           | shopper_blocked_card           |
+| `UnknownReasonLower`           | unknown_reason                 |
+| `UnknownReasonMixed`           | Unknown reason                 |

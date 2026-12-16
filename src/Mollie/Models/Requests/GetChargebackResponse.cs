@@ -22,6 +22,6 @@ namespace Mollie.Models.Requests
         /// <summary>
         /// The chargeback object.
         /// </summary>
-        public EntityChargeback? EntityChargeback { get; set; }
+        public EntityChargebackEmbedded? EntityChargebackEmbedded { get; set; }
     }
 }

@@ -3,7 +3,7 @@
 
 ## Fields
 
-| Field                                                       | Type                                                        | Required                                                    | Description                                                 |
-| ----------------------------------------------------------- | ----------------------------------------------------------- | ----------------------------------------------------------- | ----------------------------------------------------------- |
-| `HttpMeta`                                                  | [HTTPMetadata](../../Models/Components/HTTPMetadata.md)     | :heavy_check_mark:                                          | N/A                                                         |
-| `RefundResponse`                                            | [RefundResponse](../../Models/Components/RefundResponse.md) | :heavy_minus_sign:                                          | The payment object.                                         |
+| Field                                                                       | Type                                                                        | Required                                                                    | Description                                                                 |
+| --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| `HttpMeta`                                                                  | [HTTPMetadata](../../Models/Components/HTTPMetadata.md)                     | :heavy_check_mark:                                                          | N/A                                                                         |
+| `RefundResponseEmbedded`                                                    | [RefundResponseEmbedded](../../Models/Components/RefundResponseEmbedded.md) | :heavy_minus_sign:                                                          | The payment object.                                                         |

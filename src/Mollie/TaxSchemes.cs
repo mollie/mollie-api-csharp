@@ -34,8 +34,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Create a new tax scheme for your organization. A tax-scheme resource serves as a blueprint for defining a tax<br/>
         /// configuration applied to client fees.<br/>
@@ -69,8 +68,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Retrieve a paginated list of all tax schemes for your organization. If no tax schemes are available, the<br/>
         /// resulting array will be empty.<br/>
@@ -99,8 +97,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Retrieve a single tax scheme by its ID.<br/>
         /// <para>If set, this operation will use <see cref="Mollie.Models.Components.Security.AdvancedAccessToken"/> from the global security.</para>
@@ -133,8 +130,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Replace the VAT configuration of a tax scheme. The full `transactionFees` object is required again — this<br/>
         /// endpoint does not merge partial updates into the existing configuration.<br/>
@@ -162,8 +158,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Delete a tax scheme. A tax scheme that is currently attached to a client's billing configuration cannot be<br/>
         /// deleted — detach it first.<br/>
@@ -211,8 +206,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Create a new tax scheme for your organization. A tax-scheme resource serves as a blueprint for defining a tax<br/>
         /// configuration applied to client fees.<br/>
@@ -417,8 +411,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Retrieve a paginated list of all tax schemes for your organization. If no tax schemes are available, the<br/>
         /// resulting array will be empty.<br/>
@@ -643,8 +636,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Retrieve a single tax scheme by its ID.<br/>
         /// <para>If set, this operation will use <see cref="Mollie.Models.Components.Security.AdvancedAccessToken"/> from the global security.</para>
@@ -842,8 +834,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Replace the VAT configuration of a tax scheme. The full `transactionFees` object is required again — this<br/>
         /// endpoint does not merge partial updates into the existing configuration.<br/>
@@ -1016,8 +1007,7 @@ namespace Mollie
         /// <remarks>
         /// &gt; 🚧 Beta feature<br/>
         /// &gt;<br/>
-        /// &gt; This feature is currently in private beta, and the final specification may still change. To<br/>
-        /// &gt; join the beta program, reach out to <a href="mailto:partners@mollie.com">partners@mollie.com</a>.<br/>
+        /// &gt; This feature is currently in private beta, and the final specification may still change.<br/>
         /// <br/>
         /// Delete a tax scheme. A tax scheme that is currently attached to a client's billing configuration cannot be<br/>
         /// deleted — detach it first.<br/>

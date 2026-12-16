@@ -22,6 +22,6 @@ namespace Mollie.Models.Requests
         /// <summary>
         /// The payment object.
         /// </summary>
-        public RefundResponse? RefundResponse { get; set; }
+        public RefundResponseEmbedded? RefundResponseEmbedded { get; set; }
     }
 }
