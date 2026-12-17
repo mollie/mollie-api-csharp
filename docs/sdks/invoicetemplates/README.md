@@ -147,7 +147,7 @@ while(res != null)
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 403, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 403, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## Get
@@ -196,7 +196,7 @@ var res = await sdk.InvoiceTemplates.GetAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 403, 404, 429                 | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 403, 404, 429            | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## Update
@@ -254,7 +254,7 @@ var res = await sdk.InvoiceTemplates.UpdateAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 403, 404, 422, 429            | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 403, 404, 422, 429       | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## Delete
@@ -304,5 +304,5 @@ var res = await sdk.InvoiceTemplates.DeleteAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 403, 404, 429                 | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 403, 404, 429            | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |

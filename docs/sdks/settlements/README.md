@@ -123,7 +123,7 @@ var res = await sdk.Settlements.GetAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 404, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## GetOpen
@@ -192,7 +192,7 @@ var res = await sdk.Settlements.GetOpenAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 429                           | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 429                      | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## GetNext
@@ -260,7 +260,7 @@ var res = await sdk.Settlements.GetNextAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 429                           | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 429                      | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## ListPayments

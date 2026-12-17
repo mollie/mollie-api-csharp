@@ -11,7 +11,6 @@
 namespace Mollie.Models.Requests
 {
     using Mollie.Models.Components;
-    using Mollie.Models.Requests;
     using Mollie.Utils;
     using Newtonsoft.Json;
     using System;
@@ -26,6 +25,6 @@ namespace Mollie.Models.Requests
         /// <summary>
         /// A list of payment objects.
         /// </summary>
-        public ListSubscriptionPaymentsResponseBody? Object { get; set; }
+        public TwoHundred? TwoHundred { get; set; }
     }
 }

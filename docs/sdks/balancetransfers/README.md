@@ -119,7 +119,7 @@ var res = await sdk.BalanceTransfers.CreateAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 422, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 422, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## List
@@ -221,5 +221,5 @@ var res = await sdk.BalanceTransfers.GetAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 404, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |

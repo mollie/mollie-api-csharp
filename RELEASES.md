@@ -1729,3 +1729,13 @@ Based on:
 - [csharp v1.6.6] .
 ### Releases
 - [NuGet v1.6.6] https://www.nuget.org/packages/Mollie/1.6.6 - .
+
+## 2026-12-17 10:04:13
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.5 (2.973.3) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [csharp v1.6.7] .
+### Releases
+- [NuGet v1.6.7] https://www.nuget.org/packages/Mollie/1.6.7 - .

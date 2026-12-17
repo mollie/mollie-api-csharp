@@ -43,7 +43,10 @@ namespace Mollie
         /// <exception cref="OperationCanceledException">The operation was aborted via the provided cancellation token.</exception>
         /// <exception cref="HttpRequestException">The HTTP request failed due to network issues.</exception>
         /// <exception cref="ResponseValidationException">The response body could not be deserialized.</exception>
-        /// <exception cref="ErrorResponse">The request is not authenticated. Thrown when the API returns a 401, 422 or 429 response.</exception>
+        /// <exception cref="ErrorResponse">
+        /// The request is malformed. For example, if you reuse an idempotency key with different parameters or on a&lt;br/&gt;<br/>
+        /// different endpoint, or if the Authorization header is invalid. Thrown when the API returns a 400, 401, 422 or 429 response.
+        /// </exception>
         /// <exception cref="APIException">Default API Exception. Thrown when the API returns a 4XX or 5XX response.</exception>
         public  Task<CreateSessionResponse> CreateAsync(
             string? idempotencyKey = null,
@@ -72,7 +75,10 @@ namespace Mollie
         /// <exception cref="OperationCanceledException">The operation was aborted via the provided cancellation token.</exception>
         /// <exception cref="HttpRequestException">The HTTP request failed due to network issues.</exception>
         /// <exception cref="ResponseValidationException">The response body could not be deserialized.</exception>
-        /// <exception cref="ErrorResponse">The request is not authenticated. Thrown when the API returns a 401 or 429 response.</exception>
+        /// <exception cref="ErrorResponse">
+        /// The request is malformed. For example, if you reuse an idempotency key with different parameters or on a&lt;br/&gt;<br/>
+        /// different endpoint, or if the Authorization header is invalid. Thrown when the API returns a 400, 401, 404 or 429 response.
+        /// </exception>
         /// <exception cref="APIException">Default API Exception. Thrown when the API returns a 4XX or 5XX response.</exception>
         public  Task<GetSessionResponse> GetAsync(
             string sessionId,
@@ -114,7 +120,10 @@ namespace Mollie
         /// <exception cref="OperationCanceledException">The operation was aborted via the provided cancellation token.</exception>
         /// <exception cref="HttpRequestException">The HTTP request failed due to network issues.</exception>
         /// <exception cref="ResponseValidationException">The response body could not be deserialized.</exception>
-        /// <exception cref="ErrorResponse">The request is not authenticated. Thrown when the API returns a 401, 422 or 429 response.</exception>
+        /// <exception cref="ErrorResponse">
+        /// The request is malformed. For example, if you reuse an idempotency key with different parameters or on a&lt;br/&gt;<br/>
+        /// different endpoint, or if the Authorization header is invalid. Thrown when the API returns a 400, 401, 422 or 429 response.
+        /// </exception>
         /// <exception cref="APIException">Default API Exception. Thrown when the API returns a 4XX or 5XX response.</exception>
         public async  Task<CreateSessionResponse> CreateAsync(
             string? idempotencyKey = null,
@@ -255,7 +264,7 @@ namespace Mollie
 
                 throw new Models.Errors.APIException("Unknown content type received", httpRequest, httpResponse, await httpResponse.Content.ReadAsStringAsync(cancellationToken ?? CancellationToken.None));
             }
-            else if(new List<int>{401, 422, 429}.Contains(responseStatusCode))
+            else if(new List<int>{400, 401, 422, 429}.Contains(responseStatusCode))
             {
                 if(Utilities.IsContentTypeMatch("application/hal+json", contentType))
                 {
@@ -312,7 +321,10 @@ namespace Mollie
         /// <exception cref="OperationCanceledException">The operation was aborted via the provided cancellation token.</exception>
         /// <exception cref="HttpRequestException">The HTTP request failed due to network issues.</exception>
         /// <exception cref="ResponseValidationException">The response body could not be deserialized.</exception>
-        /// <exception cref="ErrorResponse">The request is not authenticated. Thrown when the API returns a 401 or 429 response.</exception>
+        /// <exception cref="ErrorResponse">
+        /// The request is malformed. For example, if you reuse an idempotency key with different parameters or on a&lt;br/&gt;<br/>
+        /// different endpoint, or if the Authorization header is invalid. Thrown when the API returns a 400, 401, 404 or 429 response.
+        /// </exception>
         /// <exception cref="APIException">Default API Exception. Thrown when the API returns a 4XX or 5XX response.</exception>
         public async  Task<GetSessionResponse> GetAsync(
             string sessionId,
@@ -449,7 +461,7 @@ namespace Mollie
 
                 throw new Models.Errors.APIException("Unknown content type received", httpRequest, httpResponse, await httpResponse.Content.ReadAsStringAsync(cancellationToken ?? CancellationToken.None));
             }
-            else if(new List<int>{401, 429}.Contains(responseStatusCode))
+            else if(new List<int>{400, 401, 404, 429}.Contains(responseStatusCode))
             {
                 if(Utilities.IsContentTypeMatch("application/hal+json", contentType))
                 {
