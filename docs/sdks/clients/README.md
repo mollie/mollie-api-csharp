@@ -178,7 +178,7 @@ var res = await sdk.Clients.GetAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 404, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## GetBillingConfiguration
@@ -259,7 +259,7 @@ var res = await sdk.Clients.GetBillingConfigurationAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 403, 404, 429                 | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 403, 404, 429            | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## UpdateBillingConfiguration

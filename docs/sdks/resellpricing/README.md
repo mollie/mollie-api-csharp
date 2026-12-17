@@ -72,7 +72,7 @@ while(res != null)
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 429                           | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 429                      | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## Create
@@ -173,7 +173,7 @@ var res = await sdk.ResellPricing.GetAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 404, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## Update
@@ -225,7 +225,7 @@ var res = await sdk.ResellPricing.UpdateAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 404, 422, 429                 | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 404, 422, 429            | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## Delete
@@ -275,7 +275,7 @@ var res = await sdk.ResellPricing.DeleteAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 404, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## ListSegmentRates
@@ -331,7 +331,7 @@ while(res != null)
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 404, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## UpdateSegmentRate
@@ -388,7 +388,7 @@ var res = await sdk.ResellPricing.UpdateSegmentRateAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 403, 404, 422, 429            | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 403, 404, 422, 429       | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## DeleteSegmentRate
@@ -438,7 +438,7 @@ var res = await sdk.ResellPricing.DeleteSegmentRateAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 404, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## ListSegmentClients
@@ -493,7 +493,7 @@ while(res != null)
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 404, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## ListRates
@@ -549,7 +549,7 @@ while(res != null)
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 429                           | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 429                      | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## UpdateRate
@@ -605,7 +605,7 @@ var res = await sdk.ResellPricing.UpdateRateAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 403, 404, 422, 429            | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 403, 404, 422, 429       | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## DeleteRate
@@ -654,7 +654,7 @@ var res = await sdk.ResellPricing.DeleteRateAsync(
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 404, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## ListClients
@@ -709,7 +709,7 @@ while(res != null)
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 404, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## ListClientRates
@@ -765,7 +765,7 @@ while(res != null)
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 404, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## GetClient
@@ -815,7 +815,7 @@ var res = await sdk.ResellPricing.GetClientAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 404, 429                      | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 404, 429                 | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
 
 ## UpdateClientSegment
@@ -868,5 +868,5 @@ var res = await sdk.ResellPricing.UpdateClientSegmentAsync(req);
 
 | Error Type                         | Status Code                        | Content Type                       |
 | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| Mollie.Models.Errors.ErrorResponse | 401, 404, 422, 429                 | application/hal+json               |
+| Mollie.Models.Errors.ErrorResponse | 400, 401, 404, 422, 429            | application/hal+json               |
 | Mollie.Models.Errors.APIException  | 4XX, 5XX                           | \*/\*                              |
