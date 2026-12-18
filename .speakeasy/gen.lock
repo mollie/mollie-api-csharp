@@ -3,17 +3,17 @@ id: 976c8649-45e4-46d8-8361-1ba937e9882e
 management:
   docChecksum: 31921a3c02bd19794d461ff957a4efe0
   docVersion: 1.0.0
-  speakeasyVersion: 1.814.5
-  generationVersion: 2.973.3
-  releaseVersion: 1.6.7
-  configChecksum: 450e5efb28fd88831c74fd1e04f49a96
+  speakeasyVersion: 1.814.6
+  generationVersion: 2.973.6
+  releaseVersion: 1.6.8
+  configChecksum: 7fd85df63ecac32f65857b581327d181
   repoURL: https://github.com/mollie/mollie-api-csharp.git
   installationURL: https://github.com/mollie/mollie-api-csharp
   published: true
 persistentEdits:
-  generation_id: 40b8983f-dd43-4921-9719-63bad798d6f5
-  pristine_commit_hash: 47a1f2c7579bb180e83637689f57dcca16a49169
-  pristine_tree_hash: 673cf9f287aadb6634f5e3b55dadd4ebc1e20dd4
+  generation_id: 098417e0-77bc-4011-9544-8ffee0e2f0da
+  pristine_commit_hash: de18aca5a1164c83aa5819f8a56b61d7f83d9ae8
+  pristine_tree_hash: 673f64451e3b636786547f793dc941f580c863a9
 features:
   csharp:
     additionalDependencies: 0.1.0
@@ -9620,8 +9620,8 @@ trackedFiles:
     pristine_git_object: 6ced5efc260fe6df498f7ef4b07a703491471f56
   src/Mollie/Mollie.csproj:
     id: 4e1ba3c4c19f
-    last_write_checksum: sha1:471a4ee9be08ce9fe0b4eaa585f9aa92f2eef62b
-    pristine_git_object: b2e5548ba50281e28bb4ec644af98c81495e8a2e
+    last_write_checksum: sha1:a84dece0cc10e3905eaa6266b6b4ba8860c6f52a
+    pristine_git_object: 215b4904e015fc33a07bc890e471e6d4e6fdcdbf
   src/Mollie/Oauth.cs:
     id: 30e84731aeeb
     last_write_checksum: sha1:8b4f30cf4d379df2a16528a2af16a02569a96297
@@ -9668,8 +9668,8 @@ trackedFiles:
     pristine_git_object: e14773504e925287f66ffc2fadaf43426e8ef1dc
   src/Mollie/SDKConfig.cs:
     id: bb24f47797f4
-    last_write_checksum: sha1:3f245e4e2ea1b5082706558efab218f1df99b8b6
-    pristine_git_object: bddea8f3490317770c128537aed7572a130f9897
+    last_write_checksum: sha1:e4806a31bfd6d3b07919ea4a40574c69cfbe4e64
+    pristine_git_object: 73ceea4b9ad74efa27289c3cd4b22d7265d0539d
   src/Mollie/SalesInvoices.cs:
     id: d2caeb4c8a1f
     last_write_checksum: sha1:a9d9214d73a90950c1fa589d8f445b6b0e4b3222
@@ -9708,8 +9708,8 @@ trackedFiles:
     pristine_git_object: cbdd3e7e8aaafc3894ea7854f92b4da5be492cbb
   src/Mollie/Utils/Constants.cs:
     id: af7ef427b9ab
-    last_write_checksum: sha1:514df327844ec33ea6c3dfe8f28864ae7a5e0e4a
-    pristine_git_object: 63811c939cecefa1a235937919996d9b5ed72659
+    last_write_checksum: sha1:17d07a6e604244595b7c9cd756ed08b36114c16a
+    pristine_git_object: 405a945cb81c7193be7e639a6ad1dbcdfb97f21b
   src/Mollie/Utils/DecimalStrConverter.cs:
     id: 879a0d1b288a
     last_write_checksum: sha1:dc9581c05fb4f79c6ce9595cc9de4befc2d43a79
@@ -16247,136 +16247,6 @@ examples:
         "400":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
 examplesVersion: 1.0.2
-releaseNotes: |
-  ## Csharp SDK Changes:
-  * `Client.Oauth.Generate()`:  `error.status[400]` **Added**
-  * `Client.Oauth.Revoke()`:  `error.status[400]` **Added**
-  * `Client.Balances.Get()`:  `error.status[400]` **Added**
-  * `Client.Balances.GetPrimary()`:  `error.status[400]` **Added**
-  * `Client.Balances.GetReport()`:  `error.status[400]` **Added**
-  * `Client.Settlements.Get()`:  `error.status[400]` **Added**
-  * `Client.Settlements.GetOpen()`:  `error.status[400]` **Added**
-  * `Client.Settlements.GetNext()`:  `error.status[400]` **Added**
-  * `Client.Invoices.Get()`:  `error.status[400]` **Added**
-  * `Client.Permissions.Get()`:  `error.status[400]` **Added**
-  * `Client.Organizations.Get()`:  `error.status[400]` **Added**
-  * `Client.Organizations.GetCurrent()`:  `error.status[400]` **Added**
-  * `Client.Organizations.GetPartner()`:  `error.status[400]` **Added**
-  * `Client.Profiles.Create()`:  `error.status[400]` **Added**
-  * `Client.Profiles.Get()`:  `error.status[400]` **Added**
-  * `Client.Profiles.Update()`:  `error.status[400]` **Added**
-  * `Client.Profiles.Delete()`:  `error.status[400]` **Added**
-  * `Client.Profiles.GetCurrent()`:  `error.status[400]` **Added**
-  * `Client.Onboarding.Get()`:  `error.status[400]` **Added**
-  * `Client.Onboarding.Submit()`:  `error.status[400]` **Added**
-  * `Client.Capabilities.List()`:  `error.status[400]` **Added**
-  * `Client.Clients.Get()`:  `error.status[400]` **Added**
-  * `Client.Clients.GetBillingConfiguration()`:  `error.status[400]` **Added**
-  * `Client.ClientLinks.Create()`:  `error.status[400]` **Added**
-  * `Client.Webhooks.Create()`:  `error.status[400]` **Added**
-  * `Client.Webhooks.Update()`:  `error.status[400]` **Added**
-  * `Client.Webhooks.Get()`:  `error.status[400]` **Added**
-  * `Client.Webhooks.Delete()`:  `error.status[400]` **Added**
-  * `Client.Webhooks.Test()`:  `error.status[400]` **Added**
-  * `Client.BalanceTransfers.Create()`:  `error.status[400]` **Added**
-  * `Client.BalanceTransfers.Get()`:  `error.status[400]` **Added**
-  * `Client.ResellPricing.List()`:  `error.status[400]` **Added**
-  * `Client.ResellPricing.Get()`:  `error.status[400]` **Added**
-  * `Client.ResellPricing.Update()`:  `error.status[400]` **Added**
-  * `Client.ResellPricing.Delete()`:  `error.status[400]` **Added**
-  * `Client.ResellPricing.ListSegmentRates()`:  `error.status[400]` **Added**
-  * `Client.ResellPricing.UpdateSegmentRate()`:  `error.status[400]` **Added**
-  * `Client.ResellPricing.DeleteSegmentRate()`:  `error.status[400]` **Added**
-  * `Client.ResellPricing.ListSegmentClients()`:  `error.status[400]` **Added**
-  * `Client.ResellPricing.ListRates()`:  `error.status[400]` **Added**
-  * `Client.ResellPricing.UpdateRate()`:  `error.status[400]` **Added**
-  * `Client.ResellPricing.DeleteRate()`:  `error.status[400]` **Added**
-  * `Client.ResellPricing.ListClients()`:  `error.status[400]` **Added**
-  * `Client.ResellPricing.ListClientRates()`:  `error.status[400]` **Added**
-  * `Client.ResellPricing.GetClient()`:  `error.status[400]` **Added**
-  * `Client.ResellPricing.UpdateClientSegment()`:  `error.status[400]` **Added**
-  * `Client.InvoiceTemplates.List()`:  `error.status[400]` **Added**
-  * `Client.InvoiceTemplates.Get()`:  `error.status[400]` **Added**
-  * `Client.InvoiceTemplates.Update()`:  `error.status[400]` **Added**
-  * `Client.InvoiceTemplates.Delete()`:  `error.status[400]` **Added**
-  * `Client.TaxSchemes.List()`:  `error.status[400]` **Added**
-  * `Client.TaxSchemes.Get()`:  `error.status[400]` **Added**
-  * `Client.TaxSchemes.Update()`:  `error.status[400]` **Added**
-  * `Client.TaxSchemes.Delete()`:  `error.status[400]` **Added**
-  * `Client.Payments.Create()`:  `error.status[400]` **Added**
-  * `Client.Payments.List()`:  `error.status[422]` **Added**
-  * `Client.Payments.Get()`:  `error.status[400]` **Added**
-  * `Client.Payments.Update()`:  `error.status[400]` **Added**
-  * `Client.Payments.Cancel()`:  `error.status[400]` **Added**
-  * `Client.Payments.ReleaseAuthorization()`:  `error.status[400]` **Added**
-  * `Client.UnmatchedCreditTransfers.Get()`:  `error.status[400]` **Added**
-  * `Client.UnmatchedCreditTransfers.Match()`:  `error.status[400]` **Added**
-  * `Client.UnmatchedCreditTransfers.Return()`:  `error.status[400]` **Added**
-  * `Client.CheckoutSessions.Create()`:  `error.status[400]` **Added**
-  * `Client.CheckoutSessions.Get()`:  `error` **Changed**
-  * `Client.Methods.List()`:  `error.status[422]` **Added**
-  * `Client.Methods.All()`:  `error.status[422]` **Added**
-  * `Client.Methods.Get()`:  `error.status[422]` **Added**
-  * `Client.Methods.Enable()`:  `error` **Changed**
-  * `Client.Methods.Disable()`:  `error` **Changed**
-  * `Client.Methods.EnableIssuer()`:  `error` **Changed**
-  * `Client.Methods.DisableIssuer()`:  `error` **Changed**
-  * `Client.Refunds.Create()`:  `error.status[400]` **Added**
-  * `Client.Refunds.Get()`:  `error.status[400]` **Added**
-  * `Client.Refunds.Cancel()`:  `error` **Changed**
-  * `Client.Refunds.All()`:  `error.status[422]` **Added**
-  * `Client.Chargebacks.Get()`:  `error.status[400]` **Added**
-  * `Client.Captures.Create()`:  `error.status[400]` **Added**
-  * `Client.Captures.Get()`:  `error.status[400]` **Added**
-  * `Client.PaymentLinks.Create()`:  `error.status[400]` **Added**
-  * `Client.PaymentLinks.Get()`:  `error.status[400]` **Added**
-  * `Client.PaymentLinks.Update()`:  `error.status[400]` **Added**
-  * `Client.PaymentLinks.Delete()`:  `error.status[400]` **Added**
-  * `Client.PaymentLinks.ListPayments()`:  `error.status[404]` **Added**
-  * `Client.Terminals.Get()`:  `error.status[400]` **Added**
-  * `Client.Terminals.TerminalsRequestPairingCode()`:  `error.status[400]` **Added**
-  * `Client.Terminals.TerminalsGetPairingCode()`:  `error.status[400]` **Added**
-  * `Client.Terminals.TerminalsRevokePairingCode()`:  `error.status[400]` **Added**
-  * `Client.Disputes.ListForPayment()`:  `error.status[403]` **Added**
-  * `Client.Disputes.List()`:  `error.status[403]` **Added**
-  * `Client.Disputes.Get()`:  `error` **Changed**
-  * `Client.Disputes.ListDefenses()`:  `error.status[403]` **Added**
-  * `Client.Disputes.GetDefense()`:  `error` **Changed**
-  * `Client.Files.List()`:  `error` **Changed**
-  * `Client.Files.Get()`:  `error` **Changed**
-  * `Client.DelayedRouting.Create()`:  `error.status[400]` **Added**
-  * `Client.DelayedRouting.List()`:  `error.status[400]` **Added**
-  * `Client.DelayedRouting.Get()`:  `error.status[400]` **Added**
-  * `Client.Customers.Create()`:  `error` **Changed**
-  * `Client.Customers.Get()`:  `error` **Changed**
-  * `Client.Customers.Update()`:  `error.status[400]` **Added**
-  * `Client.Customers.Delete()`:  `error.status[400]` **Added**
-  * `Client.Customers.CreatePayment()`:  `error` **Changed**
-  * `Client.Customers.ListPayments()`:  `error` **Changed**
-  * `Client.Mandates.Create()`:  `error` **Changed**
-  * `Client.Mandates.Get()`:  `error` **Changed**
-  * `Client.Mandates.Revoke()`:  `error` **Changed**
-  * `Client.Subscriptions.Create()`:  `error` **Changed**
-  * `Client.Subscriptions.Get()`:  `error.status[400]` **Added**
-  * `Client.Subscriptions.Update()`:  `error.status[400]` **Added**
-  * `Client.Subscriptions.Cancel()`:  `error` **Changed**
-  * `Client.Subscriptions.All()`:  `error.status[422]` **Added**
-  * `Client.Subscriptions.ListPayments()`:  `error` **Changed**
-  * `Client.SalesInvoices.Create()`:  `error.status[400]` **Added**
-  * `Client.SalesInvoices.Get()`:  `error.status[400]` **Added**
-  * `Client.SalesInvoices.Update()`:  `error.status[400]` **Added**
-  * `Client.SalesInvoices.Delete()`:  `error.status[400]` **Added**
-  * `Client.Accounts.GetAccount()`:  `error.status[400]` **Added**
-  * `Client.Accounts.Get()`:  `error.status[400]` **Added**
-  * `Client.Transfers.Create()`:  `error.status[400]` **Added**
-  * `Client.Transfers.Get()`:  `error.status[400]` **Added**
-  * `Client.VerifyPayee.Create()`:  `error.status[400]` **Added**
-  * `Client.DraftTransfers.Get()`:  `error.status[400]` **Added**
-  * `Client.DraftTransfers.Cancel()`:  `error.status[400]` **Added**
-  * `Client.Payouts.Create()`:  `error.status[400]` **Added**
-  * `Client.Payouts.List()`:  `error.status[403]` **Added**
-  * `Client.Payouts.Get()`:  `error` **Changed**
-  * `Client.Payouts.Cancel()`:  `error` **Changed**
 generatedFiles:
   - .gitattributes
   - Mollie.sln
