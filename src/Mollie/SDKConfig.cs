@@ -56,7 +56,7 @@ namespace Mollie
             ProfileId = null;
             Testmode = null;
             CustomUserAgent = null;
-            UserAgent = "speakeasy-sdk/csharp 1.6.8 2.973.6 1.0.0 Mollie";
+            UserAgent = "speakeasy-sdk/csharp 1.6.9 2.973.8 1.0.0 Mollie";
             SecuritySource = null;
             Hooks = new SDKHooks();
             RetryConfig = null;

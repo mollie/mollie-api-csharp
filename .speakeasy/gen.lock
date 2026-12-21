@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 976c8649-45e4-46d8-8361-1ba937e9882e
 management:
-  docChecksum: 31921a3c02bd19794d461ff957a4efe0
+  docChecksum: 4ef16b1ed6b8f3bef7931ca4ff1cd0c2
   docVersion: 1.0.0
-  speakeasyVersion: 1.814.6
-  generationVersion: 2.973.6
-  releaseVersion: 1.6.8
-  configChecksum: 7fd85df63ecac32f65857b581327d181
+  speakeasyVersion: 1.814.7
+  generationVersion: 2.973.8
+  releaseVersion: 1.6.9
+  configChecksum: bffbbf1f87794da8d485e7975d8b9540
   repoURL: https://github.com/mollie/mollie-api-csharp.git
   installationURL: https://github.com/mollie/mollie-api-csharp
   published: true
 persistentEdits:
-  generation_id: 098417e0-77bc-4011-9544-8ffee0e2f0da
-  pristine_commit_hash: de18aca5a1164c83aa5819f8a56b61d7f83d9ae8
-  pristine_tree_hash: 673f64451e3b636786547f793dc941f580c863a9
+  generation_id: 91332d16-d6f1-4a03-b6e4-349e0acec93e
+  pristine_commit_hash: c52c5c3307240e5025b91b65f340dc8c451da068
+  pristine_tree_hash: c7dd27b26377a56bc614957f015d27ac91eaecf7
 features:
   csharp:
     additionalDependencies: 0.1.0
@@ -912,8 +912,8 @@ trackedFiles:
     pristine_git_object: ddf2725ab97df46ec7c9199fa7601bad4932355b
   docs/Models/Components/EntityWebhookEventWebhookEventTypes.md:
     id: 950aac5c5608
-    last_write_checksum: sha1:30d551935ee05eb8124943d6e28ece8612de07d5
-    pristine_git_object: 11c094a3163aa0600060bbab2ed00a101eed9cd1
+    last_write_checksum: sha1:9cb3fb3790420ae07a344f18f5102c7d3981b84f
+    pristine_git_object: 5489434ba45e653b95c488eabb645d1c8920a09f
   docs/Models/Components/EntityWebhookLinks.md:
     id: 4d7dd6f75bd5
     last_write_checksum: sha1:08c288986f76cc19cec5431806582c5af5a89da0
@@ -2636,8 +2636,8 @@ trackedFiles:
     pristine_git_object: e98f0de1fdb7e6d749ec89cd45e86593f2166d64
   docs/Models/Components/WebhookEventTypes.md:
     id: 8f114a99ea2d
-    last_write_checksum: sha1:c5a980baef1f8dec83df6cce4ecdafbe2d6250ef
-    pristine_git_object: 5dea71095809b8b2734effbc03a909d5fcb74beb
+    last_write_checksum: sha1:89cc31e6e53aefc7327f8099b96cdb867379b805
+    pristine_git_object: 83be8d5edcaa87f062da16df98dc64fb0518ba1b
   docs/Models/Components/WebhookStatus.md:
     id: 2af02c3db301
     last_write_checksum: sha1:844fc9505307dd7389b3b16918c4a931f598aad9
@@ -5812,8 +5812,8 @@ trackedFiles:
     pristine_git_object: 80759dfbe90d068a75a2a5cb8f07155d7804270b
   src/Mollie/Models/Components/EntityWebhookEventWebhookEventTypes.cs:
     id: 90f46a8b2d27
-    last_write_checksum: sha1:0641d28d931bbd09344ba21dbe24711f8f3a0ec6
-    pristine_git_object: 832508903088fab2bdac0235af4a23f044b47097
+    last_write_checksum: sha1:50db343f103fc47a60d828beb7035bf96dac948d
+    pristine_git_object: cf467627d120803e96b1506e63b53024823308be
   src/Mollie/Models/Components/EntityWebhookLinks.cs:
     id: e7b8b3c12ba5
     last_write_checksum: sha1:36d2130cc85fa574dc82a2a7befe5261ea79f5f6
@@ -7536,8 +7536,8 @@ trackedFiles:
     pristine_git_object: ab89ed0964580c6f3a039f23b341998d820eb604
   src/Mollie/Models/Components/WebhookEventTypes.cs:
     id: ee490627bb01
-    last_write_checksum: sha1:0f3c83e9804dc73b681b8abbd5d8efca66018836
-    pristine_git_object: 9756e9563775bcedd4bcd512540d87aab6d75cfc
+    last_write_checksum: sha1:cb429cdac320304353f18e0e6914650e41084611
+    pristine_git_object: 0e75431ad89236e41b9842ff1412b8eb58571d9e
   src/Mollie/Models/Components/WebhookStatus.cs:
     id: 786ae58626ff
     last_write_checksum: sha1:df07fe23932df5d9e7ea1fe9322858edaead8d88
@@ -9620,8 +9620,8 @@ trackedFiles:
     pristine_git_object: 6ced5efc260fe6df498f7ef4b07a703491471f56
   src/Mollie/Mollie.csproj:
     id: 4e1ba3c4c19f
-    last_write_checksum: sha1:a84dece0cc10e3905eaa6266b6b4ba8860c6f52a
-    pristine_git_object: 215b4904e015fc33a07bc890e471e6d4e6fdcdbf
+    last_write_checksum: sha1:0126bffa49e65c020865f13511561a0df48d941f
+    pristine_git_object: e8a91545babb8105713d350f417a17822eed0356
   src/Mollie/Oauth.cs:
     id: 30e84731aeeb
     last_write_checksum: sha1:8b4f30cf4d379df2a16528a2af16a02569a96297
@@ -9668,8 +9668,8 @@ trackedFiles:
     pristine_git_object: e14773504e925287f66ffc2fadaf43426e8ef1dc
   src/Mollie/SDKConfig.cs:
     id: bb24f47797f4
-    last_write_checksum: sha1:e4806a31bfd6d3b07919ea4a40574c69cfbe4e64
-    pristine_git_object: 73ceea4b9ad74efa27289c3cd4b22d7265d0539d
+    last_write_checksum: sha1:65fd9440f6a3833be49820094a5c8ace41aede8d
+    pristine_git_object: cbf58cc5a04f38e5df957809c1a857483a49dd81
   src/Mollie/SalesInvoices.cs:
     id: d2caeb4c8a1f
     last_write_checksum: sha1:a9d9214d73a90950c1fa589d8f445b6b0e4b3222
@@ -9708,8 +9708,8 @@ trackedFiles:
     pristine_git_object: cbdd3e7e8aaafc3894ea7854f92b4da5be492cbb
   src/Mollie/Utils/Constants.cs:
     id: af7ef427b9ab
-    last_write_checksum: sha1:17d07a6e604244595b7c9cd756ed08b36114c16a
-    pristine_git_object: 405a945cb81c7193be7e639a6ad1dbcdfb97f21b
+    last_write_checksum: sha1:685e0197ce787eae42f063ab6e8fe5d60c79f73e
+    pristine_git_object: 73cd70c7e402d80b7f32054a8bc561dc19a14d7d
   src/Mollie/Utils/DecimalStrConverter.cs:
     id: 879a0d1b288a
     last_write_checksum: sha1:dc9581c05fb4f79c6ce9595cc9de4befc2d43a79
@@ -16247,6 +16247,7 @@ examples:
         "400":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
 examplesVersion: 1.0.2
+releaseNotes: "## Csharp SDK Changes:\n* `Client.Webhooks.Create()`: \n  *  `requestBody.EventTypesList.union(Array<webhook-event-types>)[]` **Changed**\n  *  `response.eventTypes[]` **Changed** (Breaking ⚠️)\n* `Client.Webhooks.List()`: \n  *  `request.EventTypes` **Changed**\n  *  `response.Embedded.Webhooks[].EventTypes[]` **Changed** (Breaking ⚠️)\n* `Client.Webhooks.Update()`: \n  *  `request.RequestBody.EventTypes.union(webhook-event-types)` **Changed**\n  *  `response.eventTypes[]` **Changed** (Breaking ⚠️)\n* `Client.Webhooks.Get()`:  `response.eventTypes[]` **Changed** (Breaking ⚠️)\n* `Client.WebhookEvents.Get()`:  `response.webhookEventTypes` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - Mollie.sln

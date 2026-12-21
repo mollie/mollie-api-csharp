@@ -98,6 +98,12 @@ namespace Mollie.Models.Components
         BusinessAccountDraftTransferApproved,
         [JsonProperty("business-account-draft-transfer.declined")]
         BusinessAccountDraftTransferDeclined,
+        [JsonProperty("business-account-draft-transfer.requested")]
+        BusinessAccountDraftTransferRequested,
+        [JsonProperty("business-account-draft-transfer.executed")]
+        BusinessAccountDraftTransferExecuted,
+        [JsonProperty("business-account-draft-transfer.failed")]
+        BusinessAccountDraftTransferFailed,
         [JsonProperty("business-account.created")]
         BusinessAccountCreated,
         [JsonProperty("unmatched-credit-transfer.received")]
