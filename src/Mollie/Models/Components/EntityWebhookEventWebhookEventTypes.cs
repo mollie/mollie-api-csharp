@@ -63,6 +63,9 @@ namespace Mollie.Models.Components
         public static readonly EntityWebhookEventWebhookEventTypes BusinessAccountDraftTransferCreated = new EntityWebhookEventWebhookEventTypes("business-account-draft-transfer.created");
         public static readonly EntityWebhookEventWebhookEventTypes BusinessAccountDraftTransferApproved = new EntityWebhookEventWebhookEventTypes("business-account-draft-transfer.approved");
         public static readonly EntityWebhookEventWebhookEventTypes BusinessAccountDraftTransferDeclined = new EntityWebhookEventWebhookEventTypes("business-account-draft-transfer.declined");
+        public static readonly EntityWebhookEventWebhookEventTypes BusinessAccountDraftTransferRequested = new EntityWebhookEventWebhookEventTypes("business-account-draft-transfer.requested");
+        public static readonly EntityWebhookEventWebhookEventTypes BusinessAccountDraftTransferExecuted = new EntityWebhookEventWebhookEventTypes("business-account-draft-transfer.executed");
+        public static readonly EntityWebhookEventWebhookEventTypes BusinessAccountDraftTransferFailed = new EntityWebhookEventWebhookEventTypes("business-account-draft-transfer.failed");
         public static readonly EntityWebhookEventWebhookEventTypes BusinessAccountCreated = new EntityWebhookEventWebhookEventTypes("business-account.created");
         public static readonly EntityWebhookEventWebhookEventTypes UnmatchedCreditTransferReceived = new EntityWebhookEventWebhookEventTypes("unmatched-credit-transfer.received");
         public static readonly EntityWebhookEventWebhookEventTypes UnmatchedCreditTransferMatched = new EntityWebhookEventWebhookEventTypes("unmatched-credit-transfer.matched");
@@ -124,6 +127,9 @@ namespace Mollie.Models.Components
                 ["business-account-draft-transfer.created"] = BusinessAccountDraftTransferCreated,
                 ["business-account-draft-transfer.approved"] = BusinessAccountDraftTransferApproved,
                 ["business-account-draft-transfer.declined"] = BusinessAccountDraftTransferDeclined,
+                ["business-account-draft-transfer.requested"] = BusinessAccountDraftTransferRequested,
+                ["business-account-draft-transfer.executed"] = BusinessAccountDraftTransferExecuted,
+                ["business-account-draft-transfer.failed"] = BusinessAccountDraftTransferFailed,
                 ["business-account.created"] = BusinessAccountCreated,
                 ["unmatched-credit-transfer.received"] = UnmatchedCreditTransferReceived,
                 ["unmatched-credit-transfer.matched"] = UnmatchedCreditTransferMatched,
