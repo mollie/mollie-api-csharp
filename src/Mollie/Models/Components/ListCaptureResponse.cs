@@ -92,5 +92,13 @@ namespace Mollie.Models.Components
         /// </summary>
         [JsonProperty("_links")]
         public ListCaptureResponseLinks Links { get; set; } = default!;
+
+        /// <summary>
+        /// An object with the embedded resources you requested via the `embed` query string parameter. Only present<br/>
+        /// in the response of Get capture when the `embed` parameter was used; never present on other capture<br/>
+        /// operations.
+        /// </summary>
+        [JsonProperty("_embedded")]
+        public ListCaptureResponseEmbedded? Embedded { get; set; }
     }
 }

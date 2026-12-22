@@ -107,6 +107,14 @@ namespace Mollie.Models.Components
         public ListSettlementRefundResponseLinks Links { get; set; } = default!;
 
         /// <summary>
+        /// An object with the embedded resources you requested via the `embed` query string parameter. Only present<br/>
+        /// in the response of Get refund when the `embed` parameter was used; never present on other refund<br/>
+        /// operations.
+        /// </summary>
+        [JsonProperty("_embedded")]
+        public ListSettlementRefundResponseEmbedded? Embedded { get; set; }
+
+        /// <summary>
         /// The amount deducted from your account balance for this refund, converted to the currency your account is<br/>
         /// settled in. Always a **negative** amount.<br/>
         /// <br/>

@@ -97,6 +97,14 @@ namespace Mollie.Models.Components
         public ListSettlementCaptureResponseLinks Links { get; set; } = default!;
 
         /// <summary>
+        /// An object with the embedded resources you requested via the `embed` query string parameter. Only present<br/>
+        /// in the response of Get capture when the `embed` parameter was used; never present on other capture<br/>
+        /// operations.
+        /// </summary>
+        [JsonProperty("_embedded")]
+        public ListSettlementCaptureResponseEmbedded? Embedded { get; set; }
+
+        /// <summary>
         /// The amount settled to your account for this capture, converted to the currency your account is settled in.
         /// </summary>
         [JsonProperty("settlementAmount")]

@@ -372,6 +372,14 @@ namespace Mollie.Models.Components
         [JsonProperty("_links")]
         public ListSettlementPaymentResponseLinks Links { get; set; } = default!;
 
+        /// <summary>
+        /// An object with the embedded resources you requested via the `embed` query string parameter. Only present<br/>
+        /// in the response of Get payment when the `embed` parameter was used; never present on the responses of<br/>
+        /// Create, Update, or Cancel payment.
+        /// </summary>
+        [JsonProperty("_embedded")]
+        public ListSettlementPaymentResponseEmbedded? Embedded { get; set; }
+
         [JsonProperty("settlementAmount")]
         public ListSettlementPaymentResponseSettlementAmount? SettlementAmount { get; set; }
     }

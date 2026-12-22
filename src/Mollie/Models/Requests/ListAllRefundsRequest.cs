@@ -11,6 +11,7 @@
 namespace Mollie.Models.Requests
 {
     using Mollie.Models.Components;
+    using Mollie.Models.Requests;
     using Mollie.Utils;
 
     public class ListAllRefundsRequest
@@ -40,7 +41,7 @@ namespace Mollie.Models.Requests
         /// parameter.
         /// </summary>
         [SpeakeasyMetadata("queryParam:style=form,explode=true,name=embed")]
-        public string? Embed { get; set; } = null;
+        public ListAllRefundsEmbed? Embed { get; set; }
 
         /// <summary>
         /// The identifier referring to the <a href="get-profile">profile</a> you wish to<br/>

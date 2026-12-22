@@ -798,14 +798,14 @@ namespace Mollie
                 if(Utilities.IsContentTypeMatch("application/hal+json", contentType))
                 {
                     var httpResponseBody = await httpResponse.Content.ReadAsStringAsync(cancellationToken ?? CancellationToken.None);
-                    PaymentResponseEmbedded obj;
+                    PaymentResponse obj;
                     try
                     {
-                        obj = ResponseBodyDeserializer.DeserializeNotNull<PaymentResponseEmbedded>(httpResponseBody, NullValueHandling.Ignore);
+                        obj = ResponseBodyDeserializer.DeserializeNotNull<PaymentResponse>(httpResponseBody, NullValueHandling.Ignore);
                     }
                     catch (Exception ex)
                     {
-                        throw new ResponseValidationException("Failed to deserialize response body into PaymentResponseEmbedded.", httpRequest, httpResponse, httpResponseBody, ex);
+                        throw new ResponseValidationException("Failed to deserialize response body into PaymentResponse.", httpRequest, httpResponse, httpResponseBody, ex);
                     }
 
                     var response = new GetPaymentResponse()
@@ -816,7 +816,7 @@ namespace Mollie
                             Request = httpRequest
                         }
                     };
-                    response.PaymentResponseEmbedded = obj;
+                    response.PaymentResponse = obj;
                     return response;
                 }
 

@@ -13,91 +13,15 @@ namespace Mollie.Models.Components
     using Mollie.Models.Components;
     using Mollie.Utils;
     using Newtonsoft.Json;
-    using System;
-    using System.Collections.Concurrent;
-    using System.Collections.Generic;
-    using System.Linq;
 
+    /// <summary>
+    /// An object with the embedded resources you requested via the `embed` query string parameter. Only present<br/>
+    /// in the response of Get capture when the `embed` parameter was used; never present on other capture<br/>
+    /// operations.
+    /// </summary>
     public class CaptureResponseEmbedded
     {
-        /// <summary>
-        /// Indicates the response contains a capture object. Will always contain the string `capture` for this endpoint.
-        /// </summary>
-        [JsonProperty("resource")]
-        public string Resource { get; set; } = default!;
-
-        /// <summary>
-        /// The identifier uniquely referring to this capture. Example: `cpt_mNepDkEtco6ah3QNPUGYH`.
-        /// </summary>
-        [JsonProperty("id")]
-        public string Id { get; set; } = default!;
-
-        /// <summary>
-        /// Whether this entity was created in live mode or in test mode.
-        /// </summary>
-        [JsonProperty("mode")]
-        public Mode Mode { get; set; } = default!;
-
-        /// <summary>
-        /// The description of the capture.
-        /// </summary>
-        [JsonProperty("description")]
-        public string? Description { get; set; }
-
-        /// <summary>
-        /// In v2 endpoints, monetary amounts are represented as objects with a `currency` and `value` field.
-        /// </summary>
-        [JsonProperty("amount", NullValueHandling = NullValueHandling.Include)]
-        public AmountNullable? Amount { get; set; }
-
-        [JsonProperty("status")]
-        public CaptureResponseEmbeddedStatus Status { get; set; } = default!;
-
-        /// <summary>
-        /// Provide any data you like, for example a string or a JSON object. We will save the data alongside the entity. Whenever<br/>
-        /// you fetch the entity with our API, we will also include the metadata. You can use up to approximately 1kB.
-        /// </summary>
-        [JsonProperty("metadata", NullValueHandling = NullValueHandling.Include)]
-        public Metadata? Metadata { get; set; } = null;
-
-        /// <summary>
-        /// The unique identifier of the payment this capture was created for. For example: `tr_5B8cwPMGnU6qLbRvo7qEZo`.<br/>
-        /// The full payment object can be retrieved via the payment URL in the `_links` object.
-        /// </summary>
-        [JsonProperty("paymentId")]
-        public string PaymentId { get; set; } = default!;
-
-        /// <summary>
-        /// The unique identifier of the shipment that triggered the creation of this capture, if applicable. For example:<br/>
-        /// `shp_gNapNy9qQTUFZYnCrCF7J`.
-        /// </summary>
-        [JsonProperty("shipmentId")]
-        public string? ShipmentId { get; set; } = null;
-
-        /// <summary>
-        /// The identifier referring to the settlement this capture was settled with. For example, `stl_BkEjN2eBb`. This field<br/>
-        /// is omitted if the capture is not settled (yet).
-        /// </summary>
-        [JsonProperty("settlementId")]
-        public string? SettlementId { get; set; } = null;
-
-        /// <summary>
-        /// The entity's date and time of creation, in <a href="https://en.wikipedia.org/wiki/ISO_8601">ISO 8601</a> format.
-        /// </summary>
-        [JsonProperty("createdAt")]
-        public string CreatedAt { get; set; } = default!;
-
-        /// <summary>
-        /// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.
-        /// </summary>
-        [JsonProperty("_links")]
-        public CaptureResponseEmbeddedLinks Links { get; set; } = default!;
-
-        /// <summary>
-        /// An object with the embedded resources you requested via the `embed` query string parameter. Only present<br/>
-        /// when the `embed` parameter was used.
-        /// </summary>
-        [JsonProperty("_embedded")]
-        public CaptureResponseEmbeddedEmbedded? Embedded { get; set; }
+        [JsonProperty("payment")]
+        public PaymentResponseCore? Payment { get; set; }
     }
 }

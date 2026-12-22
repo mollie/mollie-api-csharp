@@ -676,14 +676,14 @@ namespace Mollie
                 if(Utilities.IsContentTypeMatch("application/hal+json", contentType))
                 {
                     var httpResponseBody = await httpResponse.Content.ReadAsStringAsync(cancellationToken ?? CancellationToken.None);
-                    CaptureResponseEmbedded obj;
+                    CaptureResponse obj;
                     try
                     {
-                        obj = ResponseBodyDeserializer.DeserializeNotNull<CaptureResponseEmbedded>(httpResponseBody, NullValueHandling.Ignore);
+                        obj = ResponseBodyDeserializer.DeserializeNotNull<CaptureResponse>(httpResponseBody, NullValueHandling.Ignore);
                     }
                     catch (Exception ex)
                     {
-                        throw new ResponseValidationException("Failed to deserialize response body into CaptureResponseEmbedded.", httpRequest, httpResponse, httpResponseBody, ex);
+                        throw new ResponseValidationException("Failed to deserialize response body into CaptureResponse.", httpRequest, httpResponse, httpResponseBody, ex);
                     }
 
                     var response = new GetCaptureResponse()
@@ -694,7 +694,7 @@ namespace Mollie
                             Request = httpRequest
                         }
                     };
-                    response.CaptureResponseEmbedded = obj;
+                    response.CaptureResponse = obj;
                     return response;
                 }
 

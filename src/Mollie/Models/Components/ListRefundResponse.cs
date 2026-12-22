@@ -101,5 +101,13 @@ namespace Mollie.Models.Components
         /// </summary>
         [JsonProperty("_links")]
         public ListRefundResponseLinks Links { get; set; } = default!;
+
+        /// <summary>
+        /// An object with the embedded resources you requested via the `embed` query string parameter. Only present<br/>
+        /// in the response of Get refund when the `embed` parameter was used; never present on other refund<br/>
+        /// operations.
+        /// </summary>
+        [JsonProperty("_embedded")]
+        public ListRefundResponseEmbedded? Embedded { get; set; }
     }
 }

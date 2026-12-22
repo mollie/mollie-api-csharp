@@ -303,26 +303,6 @@ namespace Mollie.Models.Components
 
                 try
                 {
-                    return new Entity(EntityType.CaptureResponse)
-                    {
-                        CaptureResponse = ResponseBodyDeserializer.DeserializeUndiscriminatedUnionMember<CaptureResponse>(json)
-                    };
-                }
-                catch (ResponseBodyDeserializer.MissingMemberException)
-                {
-                    fallbackCandidates.Add((typeof(CaptureResponse), new Entity(EntityType.CaptureResponse), "CaptureResponse"));
-                }
-                catch (ResponseBodyDeserializer.DeserializationException)
-                {
-                    // try next option
-                }
-                catch (Exception)
-                {
-                    throw;
-                }
-
-                try
-                {
                     return new Entity(EntityType.EntityFile)
                     {
                         EntityFile = ResponseBodyDeserializer.DeserializeUndiscriminatedUnionMember<EntityFile>(json)
@@ -343,14 +323,14 @@ namespace Mollie.Models.Components
 
                 try
                 {
-                    return new Entity(EntityType.RefundResponse)
+                    return new Entity(EntityType.CaptureResponse)
                     {
-                        RefundResponse = ResponseBodyDeserializer.DeserializeUndiscriminatedUnionMember<RefundResponse>(json)
+                        CaptureResponse = ResponseBodyDeserializer.DeserializeUndiscriminatedUnionMember<CaptureResponse>(json)
                     };
                 }
                 catch (ResponseBodyDeserializer.MissingMemberException)
                 {
-                    fallbackCandidates.Add((typeof(RefundResponse), new Entity(EntityType.RefundResponse), "RefundResponse"));
+                    fallbackCandidates.Add((typeof(CaptureResponse), new Entity(EntityType.CaptureResponse), "CaptureResponse"));
                 }
                 catch (ResponseBodyDeserializer.DeserializationException)
                 {
@@ -371,6 +351,26 @@ namespace Mollie.Models.Components
                 catch (ResponseBodyDeserializer.MissingMemberException)
                 {
                     fallbackCandidates.Add((typeof(EntityPayoutResponse), new Entity(EntityType.EntityPayoutResponse), "EntityPayoutResponse"));
+                }
+                catch (ResponseBodyDeserializer.DeserializationException)
+                {
+                    // try next option
+                }
+                catch (Exception)
+                {
+                    throw;
+                }
+
+                try
+                {
+                    return new Entity(EntityType.RefundResponse)
+                    {
+                        RefundResponse = ResponseBodyDeserializer.DeserializeUndiscriminatedUnionMember<RefundResponse>(json)
+                    };
+                }
+                catch (ResponseBodyDeserializer.MissingMemberException)
+                {
+                    fallbackCandidates.Add((typeof(RefundResponse), new Entity(EntityType.RefundResponse), "RefundResponse"));
                 }
                 catch (ResponseBodyDeserializer.DeserializationException)
                 {

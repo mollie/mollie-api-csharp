@@ -11,6 +11,7 @@
 namespace Mollie.Models.Requests
 {
     using Mollie.Models.Components;
+    using Mollie.Models.Requests;
     using Mollie.Utils;
 
     public class ListAllChargebacksRequest
@@ -33,7 +34,7 @@ namespace Mollie.Models.Requests
         /// `embed` query string parameter.
         /// </summary>
         [SpeakeasyMetadata("queryParam:style=form,explode=true,name=embed")]
-        public string? Embed { get; set; } = null;
+        public ListAllChargebacksEmbed? Embed { get; set; }
 
         /// <summary>
         /// Used for setting the direction of the result set. Defaults to descending order, meaning the results are ordered from<br/>

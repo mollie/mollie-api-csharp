@@ -22,6 +22,6 @@ namespace Mollie.Models.Requests
         /// <summary>
         /// The capture object.
         /// </summary>
-        public CaptureResponseEmbedded? CaptureResponseEmbedded { get; set; }
+        public CaptureResponse? CaptureResponse { get; set; }
     }
 }
