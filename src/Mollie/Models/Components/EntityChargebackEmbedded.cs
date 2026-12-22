@@ -14,71 +14,14 @@ namespace Mollie.Models.Components
     using Mollie.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// An object with the embedded resources you requested via the `embed` query string parameter. Only present<br/>
+    /// in the response of Get chargeback when the `embed` parameter was used; never present when listing<br/>
+    /// chargebacks.
+    /// </summary>
     public class EntityChargebackEmbedded
     {
-        /// <summary>
-        /// Indicates the response contains a chargeback object. Will always contain the string `chargeback` for this<br/>
-        /// endpoint.
-        /// </summary>
-        [JsonProperty("resource")]
-        public string Resource { get; set; } = default!;
-
-        /// <summary>
-        /// The identifier uniquely referring to this chargeback. Example: `chb_n9z0tp`.
-        /// </summary>
-        [JsonProperty("id")]
-        public string Id { get; set; } = default!;
-
-        /// <summary>
-        /// In v2 endpoints, monetary amounts are represented as objects with a `currency` and `value` field.
-        /// </summary>
-        [JsonProperty("amount")]
-        public Amount Amount { get; set; } = default!;
-
-        /// <summary>
-        /// Reason for the chargeback as given by the bank. Only available for chargebacks of SEPA Direct Debit payments.
-        /// </summary>
-        [JsonProperty("reason")]
-        public EntityChargebackEmbeddedReason? Reason { get; set; } = null;
-
-        /// <summary>
-        /// The unique identifier of the payment this chargeback was created for. For example: `tr_5B8cwPMGnU6qLbRvo7qEZo`.<br/>
-        /// The full payment object can be retrieved via the payment URL in the `_links` object.
-        /// </summary>
-        [JsonProperty("paymentId")]
-        public string PaymentId { get; set; } = default!;
-
-        /// <summary>
-        /// The identifier referring to the settlement this payment was settled with. For example, `stl_BkEjN2eBb`. This field<br/>
-        /// is omitted if the refund is not settled (yet).
-        /// </summary>
-        [JsonProperty("settlementId")]
-        public string? SettlementId { get; set; } = null;
-
-        /// <summary>
-        /// The entity's date and time of creation, in <a href="https://en.wikipedia.org/wiki/ISO_8601">ISO 8601</a> format.
-        /// </summary>
-        [JsonProperty("createdAt")]
-        public string CreatedAt { get; set; } = default!;
-
-        /// <summary>
-        /// The date and time the chargeback was reversed if applicable, in<br/>
-        /// <a href="https://en.wikipedia.org/wiki/ISO_8601">ISO 8601</a> format.
-        /// </summary>
-        [JsonProperty("reversedAt")]
-        public string? ReversedAt { get; set; } = null;
-
-        /// <summary>
-        /// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.
-        /// </summary>
-        [JsonProperty("_links")]
-        public EntityChargebackEmbeddedLinks Links { get; set; } = default!;
-
-        /// <summary>
-        /// An object with the embedded resources you requested via the `embed` query string parameter. Only present<br/>
-        /// when the `embed` parameter was used.
-        /// </summary>
-        [JsonProperty("_embedded")]
-        public EntityChargebackEmbeddedEmbedded? Embedded { get; set; }
+        [JsonProperty("payment")]
+        public PaymentResponseCore? Payment { get; set; }
     }
 }

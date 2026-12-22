@@ -10,6 +10,7 @@
 #nullable enable
 namespace Mollie.Models.Requests
 {
+    using Mollie.Models.Requests;
     using Mollie.Utils;
 
     public class ListSettlementChargebacksRequest
@@ -37,7 +38,7 @@ namespace Mollie.Models.Requests
         /// This endpoint allows you to embed additional information via the `embed` query string parameter.
         /// </summary>
         [SpeakeasyMetadata("queryParam:style=form,explode=true,name=embed")]
-        public string? Embed { get; set; } = null;
+        public ListSettlementChargebacksEmbed? Embed { get; set; }
 
         /// <summary>
         /// Most API credentials are specifically created for either live mode or test mode. In those cases the `testmode` query<br/>

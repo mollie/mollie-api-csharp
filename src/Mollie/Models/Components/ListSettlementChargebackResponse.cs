@@ -79,6 +79,14 @@ namespace Mollie.Models.Components
         public ListSettlementChargebackResponseLinks Links { get; set; } = default!;
 
         /// <summary>
+        /// An object with the embedded resources you requested via the `embed` query string parameter. Only present<br/>
+        /// in the response of Get chargeback when the `embed` parameter was used; never present when listing<br/>
+        /// chargebacks.
+        /// </summary>
+        [JsonProperty("_embedded")]
+        public ListSettlementChargebackResponseEmbedded? Embedded { get; set; }
+
+        /// <summary>
         /// Whether this entity was created in live mode or in test mode. Settlements are always in live mode.
         /// </summary>
         [JsonProperty("mode")]

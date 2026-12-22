@@ -21,7 +21,8 @@ namespace Mollie.Models.Requests
     public class GetBalanceReportRequest
     {
         /// <summary>
-        /// Provide the ID of the related balance.
+        /// Provide the ID of the related balance, or the alias `primary` to refer to<br/>
+        /// the organization's primary balance.
         /// </summary>
         [SpeakeasyMetadata("pathParam:style=simple,explode=false,name=balanceId")]
         public string BalanceId { get; set; } = default!;
