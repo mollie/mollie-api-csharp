@@ -61,7 +61,7 @@ namespace Mollie.Models.Components
         /// The events types that are subscribed.
         /// </summary>
         [JsonProperty("eventTypes")]
-        public List<WebhookEventTypes> EventTypes { get; set; } = default!;
+        public List<WebhookEventTypesResponse> EventTypes { get; set; } = default!;
 
         /// <summary>
         /// The subscription's current status.

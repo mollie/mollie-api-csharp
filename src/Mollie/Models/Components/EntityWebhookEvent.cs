@@ -33,7 +33,7 @@ namespace Mollie.Models.Components
         public string Id { get; set; } = default!;
 
         [JsonProperty("type")]
-        public EntityWebhookEventWebhookEventTypes WebhookEventTypes { get; set; } = default!;
+        public EntityWebhookEventWebhookEventTypesResponse WebhookEventTypesResponse { get; set; } = default!;
 
         /// <summary>
         /// The entity token that triggered the event.

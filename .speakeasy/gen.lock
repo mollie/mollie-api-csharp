@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 976c8649-45e4-46d8-8361-1ba937e9882e
 management:
-  docChecksum: 90dbc6999ab35a82c68f2309a4c8f235
+  docChecksum: b9b79808b04171a405d80c5047540235
   docVersion: 1.0.0
-  speakeasyVersion: 1.814.7
-  generationVersion: 2.973.8
-  releaseVersion: 1.6.10
-  configChecksum: d4f75b21fb5527c2a7acf7b27a63ef52
+  speakeasyVersion: 1.814.8
+  generationVersion: 2.973.9
+  releaseVersion: 1.6.11
+  configChecksum: 85c5f128597046203cae24ec645d0754
   repoURL: https://github.com/mollie/mollie-api-csharp.git
   installationURL: https://github.com/mollie/mollie-api-csharp
   published: true
 persistentEdits:
-  generation_id: cd2ca3b3-f7a0-445d-83ea-81be6b28e3af
-  pristine_commit_hash: 510d9223a102708745163e98f313dc18a2fb7211
-  pristine_tree_hash: ec48fdb5caac1a5b9d9f98945e49722ff306dfdf
+  generation_id: 31e70e59-6c18-4d8a-9714-c26c4746d1c7
+  pristine_commit_hash: 5d786b4cb7de2320f4157ebc36e0bc4cef159ee9
+  pristine_tree_hash: 7573392738bff00f9d596b1e51cb8a754a18f881
 features:
   csharp:
     additionalDependencies: 0.1.0
@@ -304,8 +304,8 @@ trackedFiles:
     pristine_git_object: 73547bdf01ee9d0d71bbdaaf8e817408360932bf
   docs/Models/Components/CreateWebhook.md:
     id: a9e6788e6317
-    last_write_checksum: sha1:2ce03bab9141ce19fc8dbfb4defc4497558a2fd2
-    pristine_git_object: 175661bfc2892875777165540fb16bbd8a960ae4
+    last_write_checksum: sha1:b7a3c63788c32df6707bda34025955092dd049ee
+    pristine_git_object: acee3dc31e0aad3c4a02c2067971124873c29625
   docs/Models/Components/CreateWebhookLinks.md:
     id: e4cf5c29e865
     last_write_checksum: sha1:2b17e3f8e29407b05f95c35da23eecc9c9b42214
@@ -920,12 +920,12 @@ trackedFiles:
     pristine_git_object: 474c06b3d71e816797a09ca70723e58801788f84
   docs/Models/Components/EntityWebhook.md:
     id: e972ec4f5fce
-    last_write_checksum: sha1:9a6da49c7da375e1985fae1ddbdf1dec405ef8fd
-    pristine_git_object: 9ed4d5d8b8a57d96d01afc4c914d0ffe05cf6862
+    last_write_checksum: sha1:c1dcd2322d9ed0eb9fb4752c417ef43fc089ec75
+    pristine_git_object: 9db9344a2c32ecf75764fabcb3033a51b218a284
   docs/Models/Components/EntityWebhookEvent.md:
     id: 6b5da5302d64
-    last_write_checksum: sha1:51c52233175dcfcb8663a02c5d037ae98cdcfa52
-    pristine_git_object: e0cd227237ee65bdd106ce4aa3d8c070a7aa07a4
+    last_write_checksum: sha1:86e78b97d20dcd240a9a6e14819f4b9d93a62771
+    pristine_git_object: 32059dc3f3000d53be0f1940356e6824d03f7a1a
   docs/Models/Components/EntityWebhookEventEmbedded.md:
     id: d4c432687e32
     last_write_checksum: sha1:59a3dc9c3a1902336ed8c341b67b10567d77f910
@@ -934,10 +934,10 @@ trackedFiles:
     id: 0711f2d2ee33
     last_write_checksum: sha1:c8dbc4399c2d166b11d6b71b7f76d20bf5b15c31
     pristine_git_object: ddf2725ab97df46ec7c9199fa7601bad4932355b
-  docs/Models/Components/EntityWebhookEventWebhookEventTypes.md:
-    id: 950aac5c5608
-    last_write_checksum: sha1:9cb3fb3790420ae07a344f18f5102c7d3981b84f
-    pristine_git_object: 5489434ba45e653b95c488eabb645d1c8920a09f
+  docs/Models/Components/EntityWebhookEventWebhookEventTypesResponse.md:
+    id: 8cfe8e7d081a
+    last_write_checksum: sha1:f2504f03a75304d2bd7ca972df716f8b30f1e39a
+    pristine_git_object: 79b7a49b9133057285bc748ab806793b0675528f
   docs/Models/Components/EntityWebhookLinks.md:
     id: 4d7dd6f75bd5
     last_write_checksum: sha1:08c288986f76cc19cec5431806582c5af5a89da0
@@ -1340,8 +1340,8 @@ trackedFiles:
     pristine_git_object: 1e8bad9b0061becb08252004e9fa2d1eca83795d
   docs/Models/Components/ListEntityWebhook.md:
     id: c7c21f3d7dd9
-    last_write_checksum: sha1:333329188cb73b790c5f1f0aff916cf941b2ec86
-    pristine_git_object: 4ddddae2ecad1ba377903e06cae44f37b9521b1c
+    last_write_checksum: sha1:890af3ac284f40c17f4271815bc4acb47617e78e
+    pristine_git_object: 968d72ea3d90ab1e41dde4aff63e930e43383bc1
   docs/Models/Components/ListEntityWebhookLinks.md:
     id: 76882c8e2823
     last_write_checksum: sha1:fe4cf5a603e0e8c44fe286daad586846cf84ee44
@@ -2670,6 +2670,10 @@ trackedFiles:
     id: 8f114a99ea2d
     last_write_checksum: sha1:89cc31e6e53aefc7327f8099b96cdb867379b805
     pristine_git_object: 83be8d5edcaa87f062da16df98dc64fb0518ba1b
+  docs/Models/Components/WebhookEventTypesResponse.md:
+    id: 96db77035db0
+    last_write_checksum: sha1:cb94e0532eef5901637f087cebc60592f0c4b084
+    pristine_git_object: 2e10488dd4e96d9499d5d5d6027ba759150a1917
   docs/Models/Components/WebhookStatus.md:
     id: 2af02c3db301
     last_write_checksum: sha1:844fc9505307dd7389b3b16918c4a931f598aad9
@@ -5272,8 +5276,8 @@ trackedFiles:
     pristine_git_object: acc08882c0ac72dceacbd8230e6c28794d31aa53
   src/Mollie/Models/Components/CreateWebhook.cs:
     id: 3de83ab64f08
-    last_write_checksum: sha1:7cca372a37a23ee7a4062c00345a16be5e017f51
-    pristine_git_object: d9719d3872506038d90b155aa07759f115e32ded
+    last_write_checksum: sha1:4b6d9f2e430b802fbb764e723c6399bc9216298b
+    pristine_git_object: eeb8af9efb179ee021e512def9bce29e5a84c665
   src/Mollie/Models/Components/CreateWebhookLinks.cs:
     id: 970aaa5e095e
     last_write_checksum: sha1:c95add205fc8c660b1ba1c133478be23fcc35f02
@@ -5888,12 +5892,12 @@ trackedFiles:
     pristine_git_object: a4c13d796bda82f8c99060436054851e7a6329fe
   src/Mollie/Models/Components/EntityWebhook.cs:
     id: 6ad269962050
-    last_write_checksum: sha1:0425d4482df9d5668799e288dd920592c2da624a
-    pristine_git_object: 59db37854b101f0b96d55149994e86253f53d49c
+    last_write_checksum: sha1:a24f273dbb2e4ab79b0906bf2d893cc40847bdcb
+    pristine_git_object: e48603c2fb4a3979f6ba2ca0c25e6caf2fbf9f29
   src/Mollie/Models/Components/EntityWebhookEvent.cs:
     id: 97e452cf9585
-    last_write_checksum: sha1:5b3d46c8a51573097501366d5993c39af16382cc
-    pristine_git_object: b672ede45f727d4b8c2f74e1053245cd45336226
+    last_write_checksum: sha1:1b8c31f78e75bd80471cc4372f7298a84be660ec
+    pristine_git_object: 17e2160bb5ec6870dcb1859867dd15f44c79502b
   src/Mollie/Models/Components/EntityWebhookEventEmbedded.cs:
     id: fc04eaebb72f
     last_write_checksum: sha1:6cdf22832f86bccc360ea29bbed3582de6fba01c
@@ -5902,10 +5906,10 @@ trackedFiles:
     id: 5bbf3f756afd
     last_write_checksum: sha1:5c2c4a302bffe505540e944d1a9c4f180db8bc11
     pristine_git_object: 80759dfbe90d068a75a2a5cb8f07155d7804270b
-  src/Mollie/Models/Components/EntityWebhookEventWebhookEventTypes.cs:
-    id: 90f46a8b2d27
-    last_write_checksum: sha1:50db343f103fc47a60d828beb7035bf96dac948d
-    pristine_git_object: cf467627d120803e96b1506e63b53024823308be
+  src/Mollie/Models/Components/EntityWebhookEventWebhookEventTypesResponse.cs:
+    id: 6e429667928b
+    last_write_checksum: sha1:bf20e2fe02554bff72e528a04e383d440b547be8
+    pristine_git_object: 4a67389f6641781d23307ab717f758430ae3a254
   src/Mollie/Models/Components/EntityWebhookLinks.cs:
     id: e7b8b3c12ba5
     last_write_checksum: sha1:36d2130cc85fa574dc82a2a7befe5261ea79f5f6
@@ -6308,8 +6312,8 @@ trackedFiles:
     pristine_git_object: 1c393bd02f1bd061452121805b684a405009cd15
   src/Mollie/Models/Components/ListEntityWebhook.cs:
     id: 526030f922ad
-    last_write_checksum: sha1:21443e08b29bfdf9f403a695ce8b2fca7bdf7790
-    pristine_git_object: 7dd2abb6f95c15a75aa1fee9f0f0008a25f6e7bd
+    last_write_checksum: sha1:832b3bd1a7f15078626f86299e6440fb37688ef9
+    pristine_git_object: 117fc39ba030fbd3b9375021c977a8b3678123c8
   src/Mollie/Models/Components/ListEntityWebhookLinks.cs:
     id: 5cdcecfd2985
     last_write_checksum: sha1:c1b5f88a57b4379c37d3ce6520550a293a982715
@@ -7638,6 +7642,10 @@ trackedFiles:
     id: ee490627bb01
     last_write_checksum: sha1:cb429cdac320304353f18e0e6914650e41084611
     pristine_git_object: 0e75431ad89236e41b9842ff1412b8eb58571d9e
+  src/Mollie/Models/Components/WebhookEventTypesResponse.cs:
+    id: eecd09d21b1a
+    last_write_checksum: sha1:7db84efeb26afab9f06442bd0b83a284cad7885d
+    pristine_git_object: f6c6c24fbd431fc859c363d492b1ecd62a89d60d
   src/Mollie/Models/Components/WebhookStatus.cs:
     id: 786ae58626ff
     last_write_checksum: sha1:df07fe23932df5d9e7ea1fe9322858edaead8d88
@@ -9756,8 +9764,8 @@ trackedFiles:
     pristine_git_object: 6ced5efc260fe6df498f7ef4b07a703491471f56
   src/Mollie/Mollie.csproj:
     id: 4e1ba3c4c19f
-    last_write_checksum: sha1:33a2058cb57686b73639867f9ce62e73d890cf08
-    pristine_git_object: f08c9041722b6f93c3451841dbd256f98746f8e2
+    last_write_checksum: sha1:547349b0b2100fa1672e311417689924deb6bb0d
+    pristine_git_object: 6b607037218e0a02e5cfc4238543424c7e55e263
   src/Mollie/Oauth.cs:
     id: 30e84731aeeb
     last_write_checksum: sha1:8b4f30cf4d379df2a16528a2af16a02569a96297
@@ -9804,8 +9812,8 @@ trackedFiles:
     pristine_git_object: e14773504e925287f66ffc2fadaf43426e8ef1dc
   src/Mollie/SDKConfig.cs:
     id: bb24f47797f4
-    last_write_checksum: sha1:fc2ddd9887be0fa3fd2f7cdfdebf44b0dad96b7e
-    pristine_git_object: 6afc2f1f55ee6a29edfc5c26a28566b8764e4f57
+    last_write_checksum: sha1:1fc42a8fbc60c577a92c944a7e838b7b51059009
+    pristine_git_object: 2da84b82f5065688649b2b73212aa690b241d815
   src/Mollie/SalesInvoices.cs:
     id: d2caeb4c8a1f
     last_write_checksum: sha1:a9d9214d73a90950c1fa589d8f445b6b0e4b3222
@@ -9844,8 +9852,8 @@ trackedFiles:
     pristine_git_object: cbdd3e7e8aaafc3894ea7854f92b4da5be492cbb
   src/Mollie/Utils/Constants.cs:
     id: af7ef427b9ab
-    last_write_checksum: sha1:f20d98375193e887167e34b6bd9f8802d8ad03e7
-    pristine_git_object: 576b02a6c642242770c0068c6aac5c6664dc7cd1
+    last_write_checksum: sha1:e460802072c88c1147a856b74553a54bdce76e3c
+    pristine_git_object: 0599903390bbff35ba23c9e65cb683c94a816ef0
   src/Mollie/Utils/DecimalStrConverter.cs:
     id: 879a0d1b288a
     last_write_checksum: sha1:dc9581c05fb4f79c6ce9595cc9de4befc2d43a79
@@ -16383,7 +16391,9 @@ examples:
         "400":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
 examplesVersion: 1.0.2
-releaseNotes: "## Csharp SDK Changes:\n* `Client.Captures.List()`: \n  *  `request.Embed` **Changed** (Breaking ⚠️)\n  *  `response.Embedded.Captures[].Embedded` **Added**\n* `Client.Refunds.Get()`: \n  *  `request.Embed` **Changed** (Breaking ⚠️)\n* `Client.Captures.Get()`: \n  *  `request.Embed` **Changed** (Breaking ⚠️)\n* `Client.Settlements.ListChargebacks()`: \n  *  `request.Embed` **Changed** (Breaking ⚠️)\n  *  `response.Embedded.Chargebacks[].Embedded` **Added**\n* `Client.Chargebacks.Get()`: \n  *  `request.Embed` **Changed** (Breaking ⚠️)\n* `Client.Chargebacks.List()`: \n  *  `request.Embed` **Changed** (Breaking ⚠️)\n  *  `response.Embedded.Chargebacks[].Embedded` **Added**\n* `Client.Refunds.List()`: \n  *  `request.Embed` **Changed** (Breaking ⚠️)\n  *  `response.Embedded.Refunds[].Embedded` **Added**\n* `Client.Refunds.All()`: \n  *  `request.Embed` **Changed** (Breaking ⚠️)\n  *  `response.Embedded.Refunds[].Embedded` **Added**\n* `Client.Chargebacks.All()`: \n  *  `request.Embed` **Changed** (Breaking ⚠️)\n  *  `response.Embedded.Chargebacks[].Embedded` **Added**\n* `Client.Captures.Create()`:  `response.Embedded` **Added**\n* `Client.Settlements.ListRefunds()`:  `response.Embedded.Refunds[].Embedded` **Added**\n* `Client.Payments.List()`:  `response.Embedded.Payments[].Embedded` **Added**\n* `Client.Payments.Update()`:  `response.Embedded` **Added**\n* `Client.Payments.Get()`:  `response.Embedded` **Changed**\n* `Client.Payments.Cancel()`:  `response.Embedded` **Added**\n* `Client.Settlements.ListCaptures()`:  `response.Embedded.Captures[].Embedded` **Added**\n* `Client.WebhookEvents.Get()`:  `response.Embedded.Entity` **Changed**\n* `Client.Payments.Create()`:  `response.Embedded` **Added**\n* `Client.Settlements.ListPayments()`:  `response.Embedded.Payments[].Embedded` **Added**\n* `Client.Refunds.Create()`:  `response.Embedded` **Added**\n* `Client.PaymentLinks.ListPayments()`:  `response.Embedded.Payments[].Embedded` **Added**\n* `Client.Customers.CreatePayment()`:  `response.Embedded` **Added**\n* `Client.Customers.ListPayments()`:  `response.Embedded.Payments[].Embedded` **Added**\n* `Client.Subscriptions.ListPayments()`:  `response.Embedded.Payments[].Embedded` **Added**\n"
+releaseNotes: |
+  ## Csharp SDK Changes:
+  * `Client.WebhookEvents.Get()`:  `response` **Changed** (Breaking ⚠️)
 generatedFiles:
   - .gitattributes
   - Mollie.sln
