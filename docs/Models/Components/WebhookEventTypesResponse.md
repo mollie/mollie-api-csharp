@@ -1,4 +1,4 @@
-# EntityWebhookEventWebhookEventTypes
+# WebhookEventTypesResponse
 
 The list of events to enable for this webhook. You may specify `'*'` to add all events, except those
 that require explicit selection.
@@ -8,10 +8,10 @@ that require explicit selection.
 ```csharp
 using Mollie.Models.Components;
 
-var value = EntityWebhookEventWebhookEventTypes.PaymentPaid;
+var value = WebhookEventTypesResponse.PaymentPaid;
 
 // Open enum: use .Of() to create instances from custom string values
-var custom = EntityWebhookEventWebhookEventTypes.Of("custom_value");
+var custom = WebhookEventTypesResponse.Of("custom_value");
 ```
 
 
