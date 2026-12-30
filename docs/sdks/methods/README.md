@@ -41,6 +41,7 @@ a non-online payment method, you can use the [Get payment method endpoint](get-m
 using Mollie;
 using Mollie.Models.Components;
 using Mollie.Models.Requests;
+using System.Collections.Generic;
 
 var sdk = new Client(
     profileId: "pfl_5B8cwPMGnU",
@@ -59,8 +60,12 @@ ListMethodsRequest req = new ListMethodsRequest() {
     },
     Resource = MethodResourceParameter.Payments,
     BillingCountry = "DE",
-    IncludeWallets = MethodIncludeWalletsParameter.Applepay,
-    OrderLineCategories = LineCategories.Eco,
+    IncludeWallets = new List<MethodIncludeWalletsParameter>() {
+        MethodIncludeWalletsParameter.Applepay,
+    },
+    OrderLineCategories = new List<LineCategories>() {
+        LineCategories.Eco,
+    },
     Include = "issuers",
     IdempotencyKey = "123e4567-e89b-12d3-a456-426",
     XClientSignature = "MEUCIQDx8sJvK3z...",
@@ -78,6 +83,7 @@ var res = await sdk.Methods.ListAsync(req);
 using Mollie;
 using Mollie.Models.Components;
 using Mollie.Models.Requests;
+using System.Collections.Generic;
 
 var sdk = new Client(
     profileId: "pfl_5B8cwPMGnU",
@@ -96,8 +102,12 @@ ListMethodsRequest req = new ListMethodsRequest() {
     },
     Resource = MethodResourceParameter.Payments,
     BillingCountry = "DE",
-    IncludeWallets = MethodIncludeWalletsParameter.Applepay,
-    OrderLineCategories = LineCategories.Eco,
+    IncludeWallets = new List<MethodIncludeWalletsParameter>() {
+        MethodIncludeWalletsParameter.Applepay,
+    },
+    OrderLineCategories = new List<LineCategories>() {
+        LineCategories.Eco,
+    },
     Include = "issuers",
     IdempotencyKey = "123e4567-e89b-12d3-a456-426",
     XClientSignature = "MEUCIQDx8sJvK3z...",
@@ -115,6 +125,7 @@ var res = await sdk.Methods.ListAsync(req);
 using Mollie;
 using Mollie.Models.Components;
 using Mollie.Models.Requests;
+using System.Collections.Generic;
 
 var sdk = new Client(
     profileId: "pfl_5B8cwPMGnU",
@@ -133,8 +144,12 @@ ListMethodsRequest req = new ListMethodsRequest() {
     },
     Resource = MethodResourceParameter.Payments,
     BillingCountry = "DE",
-    IncludeWallets = MethodIncludeWalletsParameter.Applepay,
-    OrderLineCategories = LineCategories.Eco,
+    IncludeWallets = new List<MethodIncludeWalletsParameter>() {
+        MethodIncludeWalletsParameter.Applepay,
+    },
+    OrderLineCategories = new List<LineCategories>() {
+        LineCategories.Eco,
+    },
     Include = "issuers",
     IdempotencyKey = "123e4567-e89b-12d3-a456-426",
     XClientSignature = "MEUCIQDx8sJvK3z...",
