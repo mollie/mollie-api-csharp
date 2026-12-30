@@ -13,6 +13,7 @@ namespace Mollie.Models.Requests
     using Mollie.Models.Components;
     using Mollie.Utils;
     using System;
+    using System.Collections.Generic;
 
     public class ListMethodsRequest
     {
@@ -67,16 +68,16 @@ namespace Mollie.Models.Requests
         /// A comma-separated list of the wallets you support in your checkout. Wallets often require wallet specific code<br/>
         /// to check if they are available on the shoppers device, hence the need to indicate your support.
         /// </summary>
-        [SpeakeasyMetadata("queryParam:style=form,explode=true,name=includeWallets")]
-        public MethodIncludeWalletsParameter? IncludeWallets { get; set; }
+        [SpeakeasyMetadata("queryParam:style=form,explode=false,name=includeWallets")]
+        public List<MethodIncludeWalletsParameter>? IncludeWallets { get; set; }
 
         /// <summary>
         /// A comma-separated list of the line categories you support in your checkout.<br/>
         /// <br/>
         /// Example: `/v2/methods?orderLineCategories=eco,meal`
         /// </summary>
-        [SpeakeasyMetadata("queryParam:style=form,explode=true,name=orderLineCategories")]
-        public LineCategories? OrderLineCategories { get; set; }
+        [SpeakeasyMetadata("queryParam:style=form,explode=false,name=orderLineCategories")]
+        public List<LineCategories>? OrderLineCategories { get; set; }
 
         /// <summary>
         /// The identifier referring to the <a href="get-profile">profile</a> you wish to<br/>

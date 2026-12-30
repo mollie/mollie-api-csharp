@@ -15972,16 +15972,30 @@ paths:
             A comma-separated list of the wallets you support in your checkout. Wallets often require wallet specific code
             to check if they are available on the shoppers device, hence the need to indicate your support.
           in: query
+          style: form
+          explode: false
           schema:
-            $ref: '#/components/schemas/method-include-wallets-parameter'
+            type: array
+            items:
+              $ref: '#/components/schemas/method-include-wallets-parameter'
+            example:
+              - applepay
+              - googlepay
         - name: orderLineCategories
           description: |-
             A comma-separated list of the line categories you support in your checkout.
 
             Example: `/v2/methods?orderLineCategories=eco,meal`
           in: query
+          style: form
+          explode: false
           schema:
-            $ref: '#/components/schemas/line-categories'
+            type: array
+            items:
+              $ref: '#/components/schemas/line-categories'
+            example:
+              - eco
+              - meal
         - $ref: '#/components/parameters/profile-id'
         - $ref: '#/components/parameters/include'
           description: |-
@@ -36074,7 +36088,6 @@ components:
           required:
             - self
             - payment
-            - documentation
           properties:
             self:
               $ref: '#/components/schemas/url'
@@ -36238,7 +36251,6 @@ components:
           required:
             - self
             - payment
-            - documentation
           properties:
             self:
               $ref: '#/components/schemas/url'
@@ -36330,7 +36342,6 @@ components:
           required:
             - self
             - payment
-            - documentation
           properties:
             self:
               $ref: '#/components/schemas/url'
@@ -48086,7 +48097,6 @@ components:
           required:
             - self
             - payment
-            - documentation
           properties:
             self:
               $ref: '#/components/schemas/url'
@@ -48237,7 +48247,6 @@ components:
           required:
             - self
             - payment
-            - documentation
           properties:
             self:
               $ref: '#/components/schemas/url'
