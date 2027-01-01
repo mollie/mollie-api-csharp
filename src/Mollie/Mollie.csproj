@@ -3,10 +3,10 @@
   <PropertyGroup>
     <IsPackable>true</IsPackable>
     <PackageId>Mollie</PackageId>
-    <Version>1.6.12</Version>
+    <Version>1.6.13</Version>
     <TargetFramework>net8.0</TargetFramework>
     <Authors>Speakeasy</Authors>
-    <Copyright>Copyright (c) Speakeasy 2026</Copyright>
+    <Copyright>Copyright (c) Speakeasy 2027</Copyright>
     <RepositoryUrl>https://github.com/mollie/mollie-api-csharp.git</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageTags>sdk api client</PackageTags>
